@@ -53,6 +53,9 @@ public class VRMLoader : MonoBehaviour
             TryLoadRandomAvatar();
             return;
         }
+        if (string.IsNullOrEmpty(savedPath))
+            savedPath = Path.Combine(Application.dataPath, "MATE ENGINE - Avatar", "dog.vrm");
+
         if (!string.IsNullOrEmpty(savedPath))
             LoadVRM(savedPath);
     }

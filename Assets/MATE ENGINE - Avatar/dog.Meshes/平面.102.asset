@@ -1,0 +1,2900 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "\u5E73\u9762.102"
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 1344
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 268
+    localAABB:
+      m_Center: {x: -0.07563984, y: 0.3198533, z: 0.046718754}
+      m_Extent: {x: 0.011654921, y: 0.024455264, z: 0.0008594934}
+  m_Shapes:
+    vertices:
+    - vertex: {x: -0.0019833297, y: -0.0099416375, z: -0.029469308}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 0
+    - vertex: {x: -0.002193451, y: -0.0083633065, z: -0.029469261}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 1
+    - vertex: {x: 0.00000166893, y: -0.008309394, z: -0.029469864}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 2
+    - vertex: {x: 0.000018805265, y: -0.009947598, z: -0.029469859}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 3
+    - vertex: {x: -0.002299577, y: -0.0064296424, z: -0.029469242}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 4
+    - vertex: {x: -0.000017866492, y: -0.006352186, z: -0.029469859}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 5
+    - vertex: {x: 0.0021962896, y: -0.008208752, z: -0.029470446}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 6
+    - vertex: {x: 0.0020193085, y: -0.009800583, z: -0.0294704}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 7
+    - vertex: {x: 0.0022637695, y: -0.0062688887, z: -0.029470481}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 8
+    - vertex: {x: -0.0031185076, y: -0.010808915, z: -0.029468996}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 9
+    - vertex: {x: -0.003609717, y: -0.009911418, z: -0.029468875}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 10
+    - vertex: {x: -0.0018358529, y: -0.011079758, z: -0.029469341}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 11
+    - vertex: {x: -0.004013546, y: -0.0084040165, z: -0.02946877}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 12
+    - vertex: {x: -0.004190296, y: -0.0064932704, z: -0.029468728}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 13
+    - vertex: {x: -0.0042330027, y: -0.00438115, z: -0.029468725}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 14
+    - vertex: {x: -0.0023319721, y: -0.004314184, z: -0.029469237}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 15
+    - vertex: {x: -0.000037625432, y: -0.00423342, z: -0.029469864}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 16
+    - vertex: {x: 0.0022567213, y: -0.004152596, z: -0.029470485}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 17
+    - vertex: {x: 0.0041577443, y: -0.00408566, z: -0.029471003}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 18
+    - vertex: {x: 0.004154414, y: -0.00619936, z: -0.029470993}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 19
+    - vertex: {x: 0.0040159, y: -0.008121252, z: -0.029470941}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 20
+    - vertex: {x: 0.0036437884, y: -0.009655982, z: -0.029470839}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 21
+    - vertex: {x: 0.0018963739, y: -0.0109483, z: -0.029470367}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 22
+    - vertex: {x: 0.003172189, y: -0.010587394, z: -0.029470708}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 23
+    - vertex: {x: 0.000031977892, y: -0.011172682, z: -0.029469844}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 24
+    - vertex: {x: -0.0023183972, y: 0.0062939823, z: -0.029469272}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 25
+    - vertex: {x: -0.0022000521, y: 0.008209676, z: -0.029469311}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 26
+    - vertex: {x: -0.000003233552, y: 0.008309931, z: -0.02946991}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 27
+    - vertex: {x: -0.00003541261, y: 0.0063771605, z: -0.029469898}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 28
+    - vertex: {x: -0.0019749403, y: 0.009778887, z: -0.029469365}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 29
+    - vertex: {x: 0.000029563904, y: 0.00992468, z: -0.029469918}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 30
+    - vertex: {x: 0.002192527, y: 0.00836426, z: -0.029470498}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 31
+    - vertex: {x: 0.0022474453, y: 0.0064546764, z: -0.029470513}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 32
+    - vertex: {x: 0.0020305514, y: 0.009919912, z: -0.029470451}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 33
+    - vertex: {x: -0.004256487, y: 0.0041314065, z: -0.029468749}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 34
+    - vertex: {x: -0.0042101815, y: 0.0062244534, z: -0.029468756}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 35
+    - vertex: {x: -0.0023547113, y: 0.0041983128, z: -0.029469263}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 36
+    - vertex: {x: -0.004021637, y: 0.008122504, z: -0.02946881}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 37
+    - vertex: {x: -0.0036035553, y: 0.009635538, z: -0.02946893}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 38
+    - vertex: {x: -0.003101699, y: 0.010552794, z: -0.029469054}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 39
+    - vertex: {x: -0.0018142909, y: 0.010908693, z: -0.029469406}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 40
+    - vertex: {x: 0.00005684793, y: 0.011130571, z: -0.029469913}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 41
+    - vertex: {x: 0.0019207671, y: 0.0110402405, z: -0.029470429}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 42
+    - vertex: {x: 0.003193736, y: 0.010774463, z: -0.02947077}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 43
+    - vertex: {x: 0.0036551803, y: 0.009891063, z: -0.029470902}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 44
+    - vertex: {x: 0.0040130466, y: 0.008405358, z: -0.029470995}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 45
+    - vertex: {x: 0.0041390657, y: 0.0065183938, z: -0.029471025}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 46
+    - vertex: {x: 0.0022357702, y: 0.004359901, z: -0.029470503}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 47
+    - vertex: {x: 0.0041375384, y: 0.004426837, z: -0.029471021}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 48
+    - vertex: {x: -0.000059477985, y: 0.004279077, z: -0.029469889}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 49
+    - vertex: {x: -0.0023496598, y: -0.0021777153, z: -0.029469242}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 50
+    - vertex: {x: -0.0023616627, y: -0.000049352646, z: -0.029469242}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 51
+    - vertex: {x: -0.0000667572, y: 0.000031501055, z: -0.029469876}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 52
+    - vertex: {x: -0.000055015087, y: -0.0020968914, z: -0.029469868}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 53
+    - vertex: {x: -0.0023645163, y: 0.0020747185, z: -0.029469265}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 54
+    - vertex: {x: -0.00006939471, y: 0.0021555126, z: -0.029469872}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 55
+    - vertex: {x: 0.0022281483, y: 0.000112235546, z: -0.02947049}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 56
+    - vertex: {x: 0.0022396296, y: -0.0020160973, z: -0.029470488}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 57
+    - vertex: {x: 0.002225712, y: 0.0022363365, z: -0.029470503}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 58
+    - vertex: {x: -0.0042330027, y: -0.00438115, z: -0.029468725}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 59
+    - vertex: {x: -0.0042509437, y: -0.0022446513, z: -0.029468736}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 60
+    - vertex: {x: -0.0023319721, y: -0.004314184, z: -0.029469237}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 61
+    - vertex: {x: -0.0042631626, y: -0.00011625886, z: -0.029468736}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 62
+    - vertex: {x: -0.0042661875, y: 0.0020077825, z: -0.029468745}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 63
+    - vertex: {x: -0.004256487, y: 0.0041314065, z: -0.029468749}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 64
+    - vertex: {x: -0.0023547113, y: 0.0041983128, z: -0.029469263}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 65
+    - vertex: {x: -0.000059477985, y: 0.004279077, z: -0.029469889}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 66
+    - vertex: {x: 0.0022357702, y: 0.004359901, z: -0.029470503}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 67
+    - vertex: {x: 0.0041375384, y: 0.004426837, z: -0.029471021}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 68
+    - vertex: {x: 0.004127376, y: 0.0023032129, z: -0.029471016}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 69
+    - vertex: {x: 0.004129648, y: 0.00017923117, z: -0.029471012}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 70
+    - vertex: {x: 0.0041408986, y: -0.0019491911, z: -0.029471006}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 71
+    - vertex: {x: 0.0022567213, y: -0.004152596, z: -0.029470485}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 72
+    - vertex: {x: 0.0041577443, y: -0.00408566, z: -0.029471003}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 73
+    - vertex: {x: -0.000037625432, y: -0.00423342, z: -0.029469864}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 74
+    - vertex: {x: -0.0019833297, y: -0.009941608, z: -0.029469306}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 75
+    - vertex: {x: 0.000018812716, y: -0.009947628, z: -0.029469853}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 76
+    - vertex: {x: 0.0000016763806, y: -0.008309454, z: -0.029469863}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 77
+    - vertex: {x: -0.0021934435, y: -0.008363336, z: -0.029469261}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 78
+    - vertex: {x: 0.0020192936, y: -0.0098006725, z: -0.029470399}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 79
+    - vertex: {x: 0.002196297, y: -0.008208662, z: -0.029470451}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 80
+    - vertex: {x: -0.000017873943, y: -0.006352186, z: -0.029469857}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 81
+    - vertex: {x: -0.0022995844, y: -0.006429583, z: -0.02946924}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 82
+    - vertex: {x: 0.002263762, y: -0.006268829, z: -0.029470477}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 83
+    - vertex: {x: -0.0031185076, y: -0.010808945, z: -0.029468996}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 84
+    - vertex: {x: -0.0018358603, y: -0.011079788, z: -0.029469343}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 85
+    - vertex: {x: -0.0036097243, y: -0.009911388, z: -0.029468868}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 86
+    - vertex: {x: 0.000031992793, y: -0.011172712, z: -0.029469855}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 87
+    - vertex: {x: 0.0018963739, y: -0.010948271, z: -0.029470365}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 88
+    - vertex: {x: 0.0031721815, y: -0.010587394, z: -0.029470712}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 89
+    - vertex: {x: 0.0036438033, y: -0.009655982, z: -0.029470839}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 90
+    - vertex: {x: 0.0040158853, y: -0.008121252, z: -0.029470945}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 91
+    - vertex: {x: 0.004154414, y: -0.0061993897, z: -0.029470999}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 92
+    - vertex: {x: 0.0041577443, y: -0.00408569, z: -0.029470999}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 93
+    - vertex: {x: 0.0022567287, y: -0.004152626, z: -0.029470487}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 94
+    - vertex: {x: -0.000037625432, y: -0.00423342, z: -0.029469866}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 95
+    - vertex: {x: -0.0023319721, y: -0.004314214, z: -0.029469244}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 96
+    - vertex: {x: -0.0041902885, y: -0.006493211, z: -0.029468734}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 97
+    - vertex: {x: -0.00423301, y: -0.00438112, z: -0.02946872}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 98
+    - vertex: {x: -0.0040135533, y: -0.008404046, z: -0.029468765}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 99
+    - vertex: {x: -0.0023184046, y: 0.0062939525, z: -0.029469272}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 100
+    - vertex: {x: -0.00003542006, y: 0.0063771904, z: -0.029469896}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 101
+    - vertex: {x: -0.0000032261014, y: 0.00830999, z: -0.029469902}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 102
+    - vertex: {x: -0.0022000521, y: 0.008209646, z: -0.029469306}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 103
+    - vertex: {x: 0.0022474378, y: 0.006454617, z: -0.029470513}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 104
+    - vertex: {x: 0.002192542, y: 0.00836426, z: -0.029470498}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 105
+    - vertex: {x: 0.000029549003, y: 0.009924591, z: -0.029469913}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 106
+    - vertex: {x: -0.0019749403, y: 0.009778857, z: -0.02946936}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 107
+    - vertex: {x: 0.002030544, y: 0.009919792, z: -0.029470455}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 108
+    - vertex: {x: -0.004256487, y: 0.0041313767, z: -0.029468745}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 109
+    - vertex: {x: -0.0023547113, y: 0.0041983426, z: -0.029469263}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 110
+    - vertex: {x: -0.0042101666, y: 0.0062244236, z: -0.029468765}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 111
+    - vertex: {x: -0.000059463084, y: 0.004279077, z: -0.029469889}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 112
+    - vertex: {x: 0.0022357777, y: 0.004359901, z: -0.029470513}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 113
+    - vertex: {x: 0.0041375384, y: 0.004426837, z: -0.029471027}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 114
+    - vertex: {x: 0.0041390806, y: 0.0065184236, z: -0.029471034}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 115
+    - vertex: {x: 0.004013039, y: 0.008405358, z: -0.029470999}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 116
+    - vertex: {x: 0.0036551803, y: 0.009891123, z: -0.029470893}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 117
+    - vertex: {x: 0.003193736, y: 0.010774463, z: -0.029470768}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 118
+    - vertex: {x: 0.0019207597, y: 0.011040181, z: -0.029470425}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 119
+    - vertex: {x: 0.00005686283, y: 0.011130571, z: -0.029469918}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 120
+    - vertex: {x: -0.0018143132, y: 0.010908723, z: -0.029469403}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 121
+    - vertex: {x: -0.0036035478, y: 0.009635568, z: -0.029468926}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 122
+    - vertex: {x: -0.0031016842, y: 0.010552824, z: -0.029469064}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 123
+    - vertex: {x: -0.004021637, y: 0.008122534, z: -0.029468818}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 124
+    - vertex: {x: -0.0023496673, y: -0.0021777153, z: -0.029469244}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 125
+    - vertex: {x: -0.000055022538, y: -0.0020968914, z: -0.02946987}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 126
+    - vertex: {x: -0.00006676465, y: 0.00003144145, z: -0.029469881}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 127
+    - vertex: {x: -0.0023616701, y: -0.000049352646, z: -0.029469248}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 128
+    - vertex: {x: 0.0022396222, y: -0.0020160973, z: -0.029470498}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 129
+    - vertex: {x: 0.0022281557, y: 0.000112205744, z: -0.029470498}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 130
+    - vertex: {x: -0.00006939471, y: 0.0021555126, z: -0.029469885}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 131
+    - vertex: {x: -0.0023645088, y: 0.0020747185, z: -0.029469257}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 132
+    - vertex: {x: 0.0022257045, y: 0.0022363365, z: -0.029470507}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 133
+    - vertex: {x: -0.0042509288, y: -0.0022446513, z: -0.029468728}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 134
+    - vertex: {x: 0.0041408986, y: -0.0019491911, z: -0.029471012}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 135
+    - vertex: {x: 0.004129626, y: 0.00017923117, z: -0.029471016}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 136
+    - vertex: {x: 0.004127383, y: 0.0023032427, z: -0.029471025}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 137
+    - vertex: {x: -0.00426618, y: 0.0020077825, z: -0.029468747}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 138
+    - vertex: {x: -0.00426317, y: -0.000116318464, z: -0.029468732}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 139
+    - vertex: {x: -0.0019511655, y: -0.011759907, z: -0.02946931}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 140
+    - vertex: {x: 0.000040061772, y: -0.011918783, z: -0.029469857}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 141
+    - vertex: {x: 0.000042758882, y: -0.012168497, z: -0.029469851}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 142
+    - vertex: {x: -0.002055481, y: -0.011992544, z: -0.029469285}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 143
+    - vertex: {x: 0.0020263195, y: -0.011619866, z: -0.029470392}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 144
+    - vertex: {x: 0.002135612, y: -0.011844903, z: -0.029470425}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 145
+    - vertex: {x: 0.000040069222, y: -0.011918813, z: -0.029469855}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 146
+    - vertex: {x: -0.0019511655, y: -0.011759996, z: -0.02946931}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 147
+    - vertex: {x: 0.002026327, y: -0.011619896, z: -0.029470392}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 148
+    - vertex: {x: -0.0035737976, y: -0.011141032, z: -0.029468874}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 149
+    - vertex: {x: 0.000031977892, y: -0.011172682, z: -0.029469844}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 150
+    - vertex: {x: 0.0018963739, y: -0.0109483, z: -0.029470367}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 151
+    - vertex: {x: 0.0036343336, y: -0.010887086, z: -0.029470833}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 152
+    - vertex: {x: 0.003866449, y: -0.011037648, z: -0.029470893}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 153
+    - vertex: {x: 0.0036343336, y: -0.010887086, z: -0.029470835}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 154
+    - vertex: {x: 0.0031721815, y: -0.010587394, z: -0.029470712}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 155
+    - vertex: {x: -0.0035737976, y: -0.011141032, z: -0.029468872}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 156
+    - vertex: {x: -0.0031185076, y: -0.010808945, z: -0.029468996}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 157
+    - vertex: {x: -0.0038024858, y: -0.011307776, z: -0.02946881}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 158
+    - vertex: {x: 0.0046324506, y: -0.009708583, z: -0.029471103}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 159
+    - vertex: {x: 0.0051478446, y: -0.008104771, z: -0.029471254}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 160
+    - vertex: {x: 0.005526133, y: -0.008114845, z: -0.029471362}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 161
+    - vertex: {x: 0.004967548, y: -0.009773314, z: -0.0294712}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 162
+    - vertex: {x: 0.0053282604, y: -0.0061609745, z: -0.029471304}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 163
+    - vertex: {x: 0.005719647, y: -0.0061500967, z: -0.029471418}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 164
+    - vertex: {x: 0.0051478446, y: -0.008104712, z: -0.029471256}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 165
+    - vertex: {x: 0.0046324357, y: -0.009708554, z: -0.029471109}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 166
+    - vertex: {x: 0.0053282604, y: -0.0061609745, z: -0.02947131}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 167
+    - vertex: {x: 0.0053377002, y: -0.004044056, z: -0.029471321}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 168
+    - vertex: {x: 0.0057310015, y: -0.0040302575, z: -0.029471433}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 169
+    - vertex: {x: 0.005337693, y: -0.004044056, z: -0.029471327}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 170
+    - vertex: {x: -0.0053640604, y: -0.006537497, z: -0.029468404}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 171
+    - vertex: {x: -0.005144991, y: -0.008467227, z: -0.029468453}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 172
+    - vertex: {x: -0.0055227727, y: -0.0085039735, z: -0.02946836}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 173
+    - vertex: {x: -0.0057553872, y: -0.0065541863, z: -0.029468298}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 174
+    - vertex: {x: -0.0045964792, y: -0.010033578, z: -0.029468603}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 175
+    - vertex: {x: -0.0049299225, y: -0.010121882, z: -0.02946851}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 176
+    - vertex: {x: -0.005144991, y: -0.008467257, z: -0.029468464}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 177
+    - vertex: {x: -0.0053640753, y: -0.006537527, z: -0.02946841}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 178
+    - vertex: {x: -0.004596494, y: -0.010033578, z: -0.029468598}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 179
+    - vertex: {x: -0.0042330027, y: -0.00438115, z: -0.029468725}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 180
+    - vertex: {x: -0.004190296, y: -0.0064932704, z: -0.029468728}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 181
+    - vertex: {x: -0.0054129586, y: -0.0044226646, z: -0.029468397}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 182
+    - vertex: {x: -0.004013546, y: -0.0084040165, z: -0.02946877}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 183
+    - vertex: {x: -0.003609717, y: -0.009911418, z: -0.029468875}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 184
+    - vertex: {x: -0.0036097243, y: -0.009911388, z: -0.029468868}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 185
+    - vertex: {x: -0.0040135533, y: -0.008404046, z: -0.029468765}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 186
+    - vertex: {x: -0.0041902885, y: -0.006493211, z: -0.029468734}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 187
+    - vertex: {x: -0.005412966, y: -0.0044226944, z: -0.0294684}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 188
+    - vertex: {x: -0.00423301, y: -0.00438112, z: -0.02946872}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 189
+    - vertex: {x: -0.00580626, y: -0.004436463, z: -0.029468302}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 190
+    - vertex: {x: 0.0053210035, y: -0.0019075572, z: -0.029471321}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 191
+    - vertex: {x: 0.00530988, y: 0.0002207458, z: -0.029471332}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 192
+    - vertex: {x: 0.0057032853, y: 0.00023460388, z: -0.029471442}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 193
+    - vertex: {x: 0.005714372, y: -0.001893729, z: -0.02947144}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 194
+    - vertex: {x: 0.0053077266, y: 0.002344817, z: -0.029471338}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 195
+    - vertex: {x: 0.0057011694, y: 0.0023587048, z: -0.029471448}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 196
+    - vertex: {x: 0.005309865, y: 0.0002206862, z: -0.02947134}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 197
+    - vertex: {x: 0.0053210035, y: -0.001907587, z: -0.02947133}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 198
+    - vertex: {x: 0.005307719, y: 0.002344817, z: -0.029471338}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 199
+    - vertex: {x: 0.0041408986, y: -0.0019491911, z: -0.029471006}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 200
+    - vertex: {x: 0.004129648, y: 0.00017923117, z: -0.029471012}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 201
+    - vertex: {x: 0.004127376, y: 0.0023032129, z: -0.029471016}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 202
+    - vertex: {x: 0.0053179637, y: 0.004468411, z: -0.029471343}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 203
+    - vertex: {x: 0.005711429, y: 0.0044822395, z: -0.029471455}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 204
+    - vertex: {x: 0.005317956, y: 0.004468411, z: -0.029471347}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 205
+    - vertex: {x: -0.004589997, y: 0.009686798, z: -0.029468654}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 206
+    - vertex: {x: -0.005153537, y: 0.008105695, z: -0.029468503}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 207
+    - vertex: {x: -0.0055313036, y: 0.008115441, z: -0.029468402}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 208
+    - vertex: {x: -0.004922785, y: 0.009750247, z: -0.029468562}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 209
+    - vertex: {x: -0.0053845495, y: 0.0061860383, z: -0.029468447}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 210
+    - vertex: {x: -0.005776055, y: 0.0061751306, z: -0.02946834}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 211
+    - vertex: {x: -0.005153537, y: 0.008105695, z: -0.029468507}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 212
+    - vertex: {x: -0.004590012, y: 0.009686798, z: -0.029468656}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 213
+    - vertex: {x: -0.0053845495, y: 0.0061860383, z: -0.029468443}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 214
+    - vertex: {x: -0.0036035553, y: 0.009635538, z: -0.02946893}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 215
+    - vertex: {x: -0.0035536066, y: 0.010847479, z: -0.029468935}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 216
+    - vertex: {x: -0.004021637, y: 0.008122504, z: -0.02946881}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 217
+    - vertex: {x: -0.0042101815, y: 0.0062244534, z: -0.029468756}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 218
+    - vertex: {x: -0.004256487, y: 0.0041314065, z: -0.029468749}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 219
+    - vertex: {x: -0.005436912, y: 0.0040897727, z: -0.029468432}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 220
+    - vertex: {x: -0.0058303624, y: 0.004075974, z: -0.029468324}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 221
+    - vertex: {x: -0.0054369047, y: 0.004089743, z: -0.02946843}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 222
+    - vertex: {x: -0.004256487, y: 0.0041313767, z: -0.029468745}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 223
+    - vertex: {x: -0.0042101666, y: 0.0062244236, z: -0.029468765}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 224
+    - vertex: {x: -0.004021637, y: 0.008122534, z: -0.029468818}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 225
+    - vertex: {x: -0.0036035478, y: 0.009635568, z: -0.029468926}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 226
+    - vertex: {x: -0.0035535917, y: 0.010847449, z: -0.029468935}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 227
+    - vertex: {x: -0.0031016842, y: 0.010552824, z: -0.029469064}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 228
+    - vertex: {x: -0.003780596, y: 0.010995448, z: -0.029468875}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 229
+    - vertex: {x: 0.0020589605, y: 0.0117096305, z: -0.029470457}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 230
+    - vertex: {x: 0.00007387251, y: 0.011864781, z: -0.029469918}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 231
+    - vertex: {x: 0.00007957965, y: 0.012110591, z: -0.029469926}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 232
+    - vertex: {x: 0.0021710917, y: 0.011938632, z: -0.029470487}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 233
+    - vertex: {x: -0.0019216537, y: 0.0115695, z: -0.029469376}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 234
+    - vertex: {x: -0.0020233318, y: 0.011790901, z: -0.029469348}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 235
+    - vertex: {x: 0.000073865056, y: 0.011864781, z: -0.029469924}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 236
+    - vertex: {x: 0.002058968, y: 0.0117096305, z: -0.029470459}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 237
+    - vertex: {x: -0.0019216537, y: 0.0115695, z: -0.02946938}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 238
+    - vertex: {x: 0.0036600456, y: 0.0111014545, z: -0.0294709}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 239
+    - vertex: {x: 0.00005684793, y: 0.011130571, z: -0.029469913}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 240
+    - vertex: {x: 0.0036600605, y: 0.0111014545, z: -0.029470894}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 241
+    - vertex: {x: 0.003193736, y: 0.010774463, z: -0.029470768}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 242
+    - vertex: {x: 0.0038942918, y: 0.011265695, z: -0.02947096}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 243
+    - vertex: {x: 0.0053135976, y: 0.0065626204, z: -0.029471356}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 244
+    - vertex: {x: 0.005146019, y: 0.0084682405, z: -0.029471302}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 245
+    - vertex: {x: 0.005524844, y: 0.008504599, z: -0.029471409}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 246
+    - vertex: {x: 0.0057052225, y: 0.0065792203, z: -0.029471455}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 247
+    - vertex: {x: 0.0046456233, y: 0.010011882, z: -0.029471166}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 248
+    - vertex: {x: 0.004981898, y: 0.010098934, z: -0.029471254}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 249
+    - vertex: {x: 0.0051460117, y: 0.00846827, z: -0.029471299}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 250
+    - vertex: {x: 0.0053135753, y: 0.0065625906, z: -0.029471345}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 251
+    - vertex: {x: 0.0046456307, y: 0.010011941, z: -0.02947116}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 252
+    - vertex: {x: -0.0054465234, y: 0.001966238, z: -0.029468425}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 253
+    - vertex: {x: -0.0054434016, y: -0.0001578331, z: -0.029468412}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 254
+    - vertex: {x: -0.0058368146, y: -0.00017166138, z: -0.02946831}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 255
+    - vertex: {x: -0.0058399662, y: 0.0019524395, z: -0.029468311}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 256
+    - vertex: {x: -0.005431041, y: -0.0022862554, z: -0.029468408}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 257
+    - vertex: {x: -0.005824417, y: -0.0023000836, z: -0.029468304}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 258
+    - vertex: {x: -0.0054434016, y: -0.0001578331, z: -0.029468415}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 259
+    - vertex: {x: -0.005446531, y: 0.001966238, z: -0.029468426}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 260
+    - vertex: {x: -0.005431041, y: -0.0022862554, z: -0.029468415}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 261
+    - vertex: {x: -0.0042661875, y: 0.0020077825, z: -0.029468745}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 262
+    - vertex: {x: -0.0042631626, y: -0.00011625886, z: -0.029468736}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 263
+    - vertex: {x: -0.0042509437, y: -0.0022446513, z: -0.029468736}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 264
+    - vertex: {x: -0.0042509288, y: -0.0022446513, z: -0.029468728}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 265
+    - vertex: {x: -0.00426317, y: -0.000116318464, z: -0.029468732}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 266
+    - vertex: {x: -0.00426618, y: 0.0020077825, z: -0.029468747}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 267
+    - vertex: {x: -0.0033650473, y: -0.016867518, z: -0.02151673}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 0
+    - vertex: {x: -0.00372155, y: -0.01418969, z: -0.021516647}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 1
+    - vertex: {x: 0.0000028386712, y: -0.014098197, z: -0.021517659}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 2
+    - vertex: {x: 0.000031910837, y: -0.016877651, z: -0.021517653}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 3
+    - vertex: {x: -0.0039016232, y: -0.0109087825, z: -0.021516606}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 4
+    - vertex: {x: -0.000030331314, y: -0.010777384, z: -0.021517664}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 5
+    - vertex: {x: 0.0037263706, y: -0.0139274, z: -0.021518663}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 6
+    - vertex: {x: 0.00342606, y: -0.016628295, z: -0.021518573}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 7
+    - vertex: {x: 0.0038408563, y: -0.010636121, z: -0.021518715}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 8
+    - vertex: {x: -0.0052910596, y: -0.018339068, z: -0.021516204}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 9
+    - vertex: {x: -0.0061244965, y: -0.016816318, z: -0.021515982}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 10
+    - vertex: {x: -0.0031148195, y: -0.01879859, z: -0.021516787}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 11
+    - vertex: {x: -0.0068096444, y: -0.014258683, z: -0.021515807}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 12
+    - vertex: {x: -0.007109545, y: -0.011016756, z: -0.021515742}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 13
+    - vertex: {x: -0.0071819946, y: -0.007433176, z: -0.021515733}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 14
+    - vertex: {x: -0.003956586, y: -0.00731954, z: -0.02151661}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 15
+    - vertex: {x: -0.000063836575, y: -0.0071825385, z: -0.021517672}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 16
+    - vertex: {x: 0.0038288906, y: -0.007045418, z: -0.021518726}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 17
+    - vertex: {x: 0.0070542917, y: -0.006931901, z: -0.021519603}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 18
+    - vertex: {x: 0.007048659, y: -0.010518104, z: -0.02151958}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 19
+    - vertex: {x: 0.006813623, y: -0.013778925, z: -0.021519503}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 20
+    - vertex: {x: 0.0061822906, y: -0.016382873, z: -0.021519326}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 21
+    - vertex: {x: 0.0032175109, y: -0.01857552, z: -0.021518512}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 22
+    - vertex: {x: 0.005382143, y: -0.017963111, z: -0.021519098}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 23
+    - vertex: {x: 0.000054255128, y: -0.018956214, z: -0.021517644}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 24
+    - vertex: {x: -0.0039335415, y: 0.010678798, z: -0.021516664}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 25
+    - vertex: {x: -0.0037327632, y: 0.013929129, z: -0.021516731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 26
+    - vertex: {x: -0.0000054761767, y: 0.01409933, z: -0.021517731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 27
+    - vertex: {x: -0.000060081482, y: 0.010820031, z: -0.021517722}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 28
+    - vertex: {x: -0.0033508092, y: 0.01659149, z: -0.021516826}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 29
+    - vertex: {x: 0.000050142407, y: 0.016838849, z: -0.021517755}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 30
+    - vertex: {x: 0.003719993, y: 0.0141914785, z: -0.02151874}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 31
+    - vertex: {x: 0.0038131475, y: 0.010951459, z: -0.02151877}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 32
+    - vertex: {x: 0.0034451634, y: 0.016830772, z: -0.021518666}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 33
+    - vertex: {x: -0.0072218403, y: 0.0070096254, z: -0.021515774}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 34
+    - vertex: {x: -0.007143259, y: 0.01056096, z: -0.02151579}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 35
+    - vertex: {x: -0.003995165, y: 0.007123232, z: -0.021516649}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 36
+    - vertex: {x: -0.0068233684, y: 0.013781279, z: -0.021515878}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 37
+    - vertex: {x: -0.0061140284, y: 0.016348392, z: -0.021516083}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 38
+    - vertex: {x: -0.005262539, y: 0.01790464, z: -0.0215163}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 39
+    - vertex: {x: -0.003078267, y: 0.018508494, z: -0.021516895}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 40
+    - vertex: {x: 0.00009646267, y: 0.018884927, z: -0.021517752}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 41
+    - vertex: {x: 0.003258884, y: 0.018731594, z: -0.02151861}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 42
+    - vertex: {x: 0.005418688, y: 0.018280625, z: -0.021519205}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 43
+    - vertex: {x: 0.00620161, y: 0.016781956, z: -0.02151942}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 44
+    - vertex: {x: 0.00680878, y: 0.014261156, z: -0.021519583}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 45
+    - vertex: {x: 0.0070226192, y: 0.011059612, z: -0.021519635}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 46
+    - vertex: {x: 0.0037933514, y: 0.007397324, z: -0.021518763}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 47
+    - vertex: {x: 0.007020019, y: 0.00751096, z: -0.021519639}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 48
+    - vertex: {x: -0.00010091066, y: 0.007260233, z: -0.021517707}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 49
+    - vertex: {x: -0.003986597, y: -0.0036947727, z: -0.021516621}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 50
+    - vertex: {x: -0.0040069595, y: -0.000083595514, z: -0.021516627}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 51
+    - vertex: {x: -0.000113263726, y: 0.00005349517, z: -0.021517687}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 52
+    - vertex: {x: -0.000093348324, y: -0.003557682, z: -0.021517677}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 53
+    - vertex: {x: -0.004011795, y: 0.0035201907, z: -0.021516645}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 54
+    - vertex: {x: -0.000117748976, y: 0.003657341, z: -0.021517692}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 55
+    - vertex: {x: 0.0037804171, y: 0.00019049644, z: -0.021518735}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 56
+    - vertex: {x: 0.003799893, y: -0.0034205616, z: -0.021518731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 57
+    - vertex: {x: 0.0037762895, y: 0.0037944317, z: -0.021518746}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 58
+    - vertex: {x: -0.0071819946, y: -0.007433176, z: -0.021515733}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 59
+    - vertex: {x: -0.007212423, y: -0.0038083494, z: -0.021515755}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 60
+    - vertex: {x: -0.003956586, y: -0.00731954, z: -0.02151661}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 61
+    - vertex: {x: -0.0072331578, y: -0.00019720197, z: -0.021515755}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 62
+    - vertex: {x: -0.0072382838, y: 0.0034065843, z: -0.021515764}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 63
+    - vertex: {x: -0.0072218403, y: 0.0070096254, z: -0.021515774}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 64
+    - vertex: {x: -0.003995165, y: 0.007123232, z: -0.021516649}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 65
+    - vertex: {x: -0.00010091066, y: 0.007260233, z: -0.021517707}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 66
+    - vertex: {x: 0.0037933514, y: 0.007397324, z: -0.021518763}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 67
+    - vertex: {x: 0.007020019, y: 0.00751096, z: -0.021519639}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 68
+    - vertex: {x: 0.007002771, y: 0.0039079785, z: -0.021519624}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 69
+    - vertex: {x: 0.007006608, y: 0.0003041029, z: -0.02151961}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 70
+    - vertex: {x: 0.0070257187, y: -0.0033070147, z: -0.021519605}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 71
+    - vertex: {x: 0.0038288906, y: -0.007045418, z: -0.021518726}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 72
+    - vertex: {x: 0.0070542917, y: -0.006931901, z: -0.021519603}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 73
+    - vertex: {x: -0.000063836575, y: -0.0071825385, z: -0.021517672}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 74
+    - vertex: {x: -0.0033650473, y: -0.016867489, z: -0.021516731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 75
+    - vertex: {x: 0.000031910837, y: -0.016877651, z: -0.021517651}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 76
+    - vertex: {x: 0.0000028535724, y: -0.014098227, z: -0.021517659}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 77
+    - vertex: {x: -0.0037215427, y: -0.01418969, z: -0.021516643}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 78
+    - vertex: {x: 0.00342606, y: -0.016628295, z: -0.021518575}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 79
+    - vertex: {x: 0.0037263706, y: -0.0139273405, z: -0.021518664}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 80
+    - vertex: {x: -0.000030316412, y: -0.010777444, z: -0.021517662}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 81
+    - vertex: {x: -0.0039016232, y: -0.0109087825, z: -0.02151661}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 82
+    - vertex: {x: 0.0038408488, y: -0.010636061, z: -0.02151871}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 83
+    - vertex: {x: -0.0052910596, y: -0.018339097, z: -0.0215162}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 84
+    - vertex: {x: -0.003114827, y: -0.01879856, z: -0.021516787}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 85
+    - vertex: {x: -0.006124504, y: -0.016816288, z: -0.021515982}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 86
+    - vertex: {x: 0.00005426258, y: -0.018956214, z: -0.021517646}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 87
+    - vertex: {x: 0.0032175109, y: -0.01857552, z: -0.021518508}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 88
+    - vertex: {x: 0.0053821355, y: -0.017963141, z: -0.021519102}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 89
+    - vertex: {x: 0.0061823055, y: -0.016382873, z: -0.021519322}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 90
+    - vertex: {x: 0.0068136007, y: -0.013778895, z: -0.021519504}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 91
+    - vertex: {x: 0.007048644, y: -0.010518193, z: -0.021519583}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 92
+    - vertex: {x: 0.007054299, y: -0.006931931, z: -0.0215196}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 93
+    - vertex: {x: 0.0038288906, y: -0.007045448, z: -0.021518726}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 94
+    - vertex: {x: -0.000063851476, y: -0.0071825087, z: -0.021517668}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 95
+    - vertex: {x: -0.003956571, y: -0.007319659, z: -0.021516616}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 96
+    - vertex: {x: -0.007109523, y: -0.011016697, z: -0.021515746}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 97
+    - vertex: {x: -0.0071819946, y: -0.0074332356, z: -0.021515733}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 98
+    - vertex: {x: -0.006809652, y: -0.014258683, z: -0.021515807}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 99
+    - vertex: {x: -0.0039335564, y: 0.010678768, z: -0.021516664}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 100
+    - vertex: {x: -0.000060088933, y: 0.010820061, z: -0.021517722}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 101
+    - vertex: {x: -0.0000054761767, y: 0.014099389, z: -0.021517731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 102
+    - vertex: {x: -0.0037327632, y: 0.013929129, z: -0.021516722}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 103
+    - vertex: {x: 0.00381314, y: 0.010951459, z: -0.021518767}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 104
+    - vertex: {x: 0.0037200004, y: 0.014191449, z: -0.02151874}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 105
+    - vertex: {x: 0.000050142407, y: 0.016838819, z: -0.021517748}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 106
+    - vertex: {x: -0.0033508167, y: 0.01659149, z: -0.02151682}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 107
+    - vertex: {x: 0.003445156, y: 0.016830683, z: -0.021518663}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 108
+    - vertex: {x: -0.0072218403, y: 0.0070096254, z: -0.021515772}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 109
+    - vertex: {x: -0.003995165, y: 0.007123232, z: -0.021516653}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 110
+    - vertex: {x: -0.0071432516, y: 0.01056093, z: -0.0215158}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 111
+    - vertex: {x: -0.00010091066, y: 0.007260263, z: -0.021517707}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 112
+    - vertex: {x: 0.0037933588, y: 0.0073973536, z: -0.021518767}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 113
+    - vertex: {x: 0.007020019, y: 0.0075109303, z: -0.021519639}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 114
+    - vertex: {x: 0.0070226267, y: 0.011059642, z: -0.021519642}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 115
+    - vertex: {x: 0.0068087727, y: 0.014261186, z: -0.021519586}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 116
+    - vertex: {x: 0.0062016174, y: 0.016781986, z: -0.021519417}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 117
+    - vertex: {x: 0.0054186955, y: 0.018280625, z: -0.021519199}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 118
+    - vertex: {x: 0.0032588914, y: 0.018731564, z: -0.021518614}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 119
+    - vertex: {x: 0.00009646267, y: 0.018884957, z: -0.021517761}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 120
+    - vertex: {x: -0.0030782744, y: 0.018508494, z: -0.021516891}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 121
+    - vertex: {x: -0.0061140284, y: 0.016348392, z: -0.021516075}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 122
+    - vertex: {x: -0.005262524, y: 0.01790464, z: -0.021516306}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 123
+    - vertex: {x: -0.0068233684, y: 0.0137812495, z: -0.021515885}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 124
+    - vertex: {x: -0.003986597, y: -0.0036947727, z: -0.021516617}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 125
+    - vertex: {x: -0.000093348324, y: -0.0035576522, z: -0.021517677}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 126
+    - vertex: {x: -0.00011328608, y: 0.000053465366, z: -0.021517692}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 127
+    - vertex: {x: -0.004006967, y: -0.000083595514, z: -0.021516627}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 128
+    - vertex: {x: 0.003799893, y: -0.0034205914, z: -0.021518735}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 129
+    - vertex: {x: 0.0037804097, y: 0.00019049644, z: -0.02151874}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 130
+    - vertex: {x: -0.000117756426, y: 0.0036573112, z: -0.0215177}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 131
+    - vertex: {x: -0.00401178, y: 0.0035201907, z: -0.021516636}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 132
+    - vertex: {x: 0.003776282, y: 0.003794402, z: -0.021518754}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 133
+    - vertex: {x: -0.0072124153, y: -0.0038083196, z: -0.021515748}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 134
+    - vertex: {x: 0.007025704, y: -0.0033070445, z: -0.021519605}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 135
+    - vertex: {x: 0.007006593, y: 0.0003041029, z: -0.021519614}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 136
+    - vertex: {x: 0.0070027784, y: 0.0039079487, z: -0.021519626}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 137
+    - vertex: {x: -0.0072382838, y: 0.0034065843, z: -0.021515757}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 138
+    - vertex: {x: -0.0072331727, y: -0.00019723177, z: -0.021515753}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 139
+    - vertex: {x: -0.0033104792, y: -0.019952595, z: -0.02151673}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 140
+    - vertex: {x: 0.00006797165, y: -0.020222068, z: -0.021517646}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 141
+    - vertex: {x: 0.000072553754, y: -0.020645827, z: -0.021517646}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 142
+    - vertex: {x: -0.0034874678, y: -0.020347267, z: -0.021516686}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 143
+    - vertex: {x: 0.003437981, y: -0.019714952, z: -0.021518564}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 144
+    - vertex: {x: 0.0036233962, y: -0.020096779, z: -0.021518614}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 145
+    - vertex: {x: 0.00006797165, y: -0.020222098, z: -0.021517644}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 146
+    - vertex: {x: -0.0033104718, y: -0.019952655, z: -0.021516731}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 147
+    - vertex: {x: 0.0034379885, y: -0.019714981, z: -0.021518566}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 148
+    - vertex: {x: -0.006063536, y: -0.01890245, z: -0.02151599}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 149
+    - vertex: {x: 0.000054255128, y: -0.018956214, z: -0.021517644}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 150
+    - vertex: {x: 0.0032175109, y: -0.01857552, z: -0.021518512}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 151
+    - vertex: {x: 0.0061662346, y: -0.018471658, z: -0.021519309}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 152
+    - vertex: {x: 0.0065600798, y: -0.018727094, z: -0.021519413}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 153
+    - vertex: {x: 0.006166227, y: -0.018471688, z: -0.021519305}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 154
+    - vertex: {x: 0.0053821355, y: -0.017963141, z: -0.021519102}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 155
+    - vertex: {x: -0.0060635507, y: -0.01890245, z: -0.021515988}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 156
+    - vertex: {x: -0.0052910596, y: -0.018339097, z: -0.0215162}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 157
+    - vertex: {x: -0.0064515546, y: -0.019185424, z: -0.021515885}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 158
+    - vertex: {x: 0.007859699, y: -0.016472101, z: -0.021519775}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 159
+    - vertex: {x: 0.008734167, y: -0.013751, z: -0.021520028}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 160
+    - vertex: {x: 0.009375989, y: -0.013768047, z: -0.021520203}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 161
+    - vertex: {x: 0.008428253, y: -0.016581863, z: -0.021519935}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 162
+    - vertex: {x: 0.009040251, y: -0.010452956, z: -0.021520121}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 163
+    - vertex: {x: 0.009704329, y: -0.010434538, z: -0.021520305}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 164
+    - vertex: {x: 0.008734167, y: -0.01375097, z: -0.021520028}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 165
+    - vertex: {x: 0.007859692, y: -0.016472071, z: -0.021519776}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 166
+    - vertex: {x: 0.009040251, y: -0.010452956, z: -0.021520121}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 167
+    - vertex: {x: 0.009056278, y: -0.006861359, z: -0.021520136}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 168
+    - vertex: {x: 0.009723596, y: -0.0068378747, z: -0.021520328}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 169
+    - vertex: {x: 0.009056263, y: -0.0068614185, z: -0.021520143}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 170
+    - vertex: {x: -0.009101026, y: -0.011091828, z: -0.021515196}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 171
+    - vertex: {x: -0.008729331, y: -0.014366031, z: -0.02151528}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 172
+    - vertex: {x: -0.009370305, y: -0.014428288, z: -0.021515114}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 173
+    - vertex: {x: -0.009764977, y: -0.0111202, z: -0.021515014}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 174
+    - vertex: {x: -0.0077986866, y: -0.017023623, z: -0.021515526}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 175
+    - vertex: {x: -0.008364432, y: -0.01717338, z: -0.021515371}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 176
+    - vertex: {x: -0.008729324, y: -0.014366031, z: -0.021515287}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 177
+    - vertex: {x: -0.009101033, y: -0.011091858, z: -0.021515202}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 178
+    - vertex: {x: -0.007798694, y: -0.017023623, z: -0.021515524}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 179
+    - vertex: {x: -0.0071819946, y: -0.007433176, z: -0.021515733}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 180
+    - vertex: {x: -0.007109545, y: -0.011016756, z: -0.021515742}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 181
+    - vertex: {x: -0.009183973, y: -0.0075036883, z: -0.021515187}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 182
+    - vertex: {x: -0.0068096444, y: -0.014258683, z: -0.021515807}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 183
+    - vertex: {x: -0.0061244965, y: -0.016816318, z: -0.021515982}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 184
+    - vertex: {x: -0.006124504, y: -0.016816288, z: -0.021515982}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 185
+    - vertex: {x: -0.006809652, y: -0.014258683, z: -0.021515807}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 186
+    - vertex: {x: -0.007109523, y: -0.011016697, z: -0.021515746}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 187
+    - vertex: {x: -0.0091839805, y: -0.0075036883, z: -0.02151519}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 188
+    - vertex: {x: -0.0071819946, y: -0.0074332356, z: -0.021515733}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 189
+    - vertex: {x: -0.009851284, y: -0.0075271726, z: -0.02151501}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 190
+    - vertex: {x: 0.0090279505, y: -0.0032364726, z: -0.021520147}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 191
+    - vertex: {x: 0.009009078, y: 0.0003746152, z: -0.021520153}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 192
+    - vertex: {x: 0.009676568, y: 0.00039809942, z: -0.021520339}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 193
+    - vertex: {x: 0.0096953735, y: -0.0032129884, z: -0.021520332}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 194
+    - vertex: {x: 0.009005435, y: 0.003978491, z: -0.02152017}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 195
+    - vertex: {x: 0.00967297, y: 0.004002005, z: -0.021520354}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 196
+    - vertex: {x: 0.009009063, y: 0.0003745854, z: -0.021520156}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 197
+    - vertex: {x: 0.0090279505, y: -0.0032364726, z: -0.021520147}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 198
+    - vertex: {x: 0.00900542, y: 0.003978461, z: -0.021520168}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 199
+    - vertex: {x: 0.0070257187, y: -0.0033070147, z: -0.021519605}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 200
+    - vertex: {x: 0.007006608, y: 0.0003041029, z: -0.02151961}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 201
+    - vertex: {x: 0.007002771, y: 0.0039079785, z: -0.021519624}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 202
+    - vertex: {x: 0.009022787, y: 0.0075814426, z: -0.021520177}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 203
+    - vertex: {x: 0.009690374, y: 0.0076049566, z: -0.021520367}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 204
+    - vertex: {x: 0.00902278, y: 0.0075814426, z: -0.02152018}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 205
+    - vertex: {x: -0.0077876896, y: 0.016435266, z: -0.021515615}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 206
+    - vertex: {x: -0.0087438375, y: 0.013752729, z: -0.021515356}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 207
+    - vertex: {x: -0.009384766, y: 0.013769209, z: -0.021515187}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 208
+    - vertex: {x: -0.008352317, y: 0.016542971, z: -0.021515463}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 209
+    - vertex: {x: -0.009135768, y: 0.010495663, z: -0.021515256}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 210
+    - vertex: {x: -0.009800024, y: 0.010477126, z: -0.021515077}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 211
+    - vertex: {x: -0.0087438375, y: 0.013752699, z: -0.02151536}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 212
+    - vertex: {x: -0.007787697, y: 0.016435266, z: -0.02151562}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 213
+    - vertex: {x: -0.009135775, y: 0.0104956925, z: -0.021515252}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 214
+    - vertex: {x: -0.0061140284, y: 0.016348392, z: -0.021516083}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 215
+    - vertex: {x: -0.0060292706, y: 0.018404633, z: -0.02151609}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 216
+    - vertex: {x: -0.0068233684, y: 0.013781279, z: -0.021515878}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 217
+    - vertex: {x: -0.007143259, y: 0.01056096, z: -0.02151579}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 218
+    - vertex: {x: -0.0072218403, y: 0.0070096254, z: -0.021515774}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 219
+    - vertex: {x: -0.009224609, y: 0.0069390237, z: -0.021515232}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 220
+    - vertex: {x: -0.009892188, y: 0.006915599, z: -0.021515053}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 221
+    - vertex: {x: -0.009224601, y: 0.0069390237, z: -0.021515232}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 222
+    - vertex: {x: -0.0072218403, y: 0.0070096254, z: -0.021515772}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 223
+    - vertex: {x: -0.0071432516, y: 0.01056093, z: -0.0215158}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 224
+    - vertex: {x: -0.0068233684, y: 0.0137812495, z: -0.021515885}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 225
+    - vertex: {x: -0.0061140284, y: 0.016348392, z: -0.021516075}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 226
+    - vertex: {x: -0.0060292482, y: 0.018404603, z: -0.021516094}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 227
+    - vertex: {x: -0.005262524, y: 0.01790464, z: -0.021516306}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 228
+    - vertex: {x: -0.006414406, y: 0.018655717, z: -0.021515986}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 229
+    - vertex: {x: 0.0034933612, y: 0.01986739, z: -0.021518668}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 230
+    - vertex: {x: 0.00012534112, y: 0.020130634, z: -0.021517763}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 231
+    - vertex: {x: 0.00013499707, y: 0.020547748, z: -0.021517767}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 232
+    - vertex: {x: 0.0036835968, y: 0.020255953, z: -0.021518726}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 233
+    - vertex: {x: -0.0032604188, y: 0.019629627, z: -0.021516843}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 234
+    - vertex: {x: -0.0034329295, y: 0.020005345, z: -0.021516798}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 235
+    - vertex: {x: 0.00012532622, y: 0.020130634, z: -0.021517767}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 236
+    - vertex: {x: 0.0034933612, y: 0.01986739, z: -0.021518676}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 237
+    - vertex: {x: -0.0032604113, y: 0.019629627, z: -0.021516846}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 238
+    - vertex: {x: 0.0062098727, y: 0.018835425, z: -0.021519413}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 239
+    - vertex: {x: 0.00009646267, y: 0.018884927, z: -0.021517752}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 240
+    - vertex: {x: 0.006209895, y: 0.018835425, z: -0.021519415}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 241
+    - vertex: {x: 0.0054186955, y: 0.018280625, z: -0.021519199}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 242
+    - vertex: {x: 0.006607309, y: 0.019114107, z: -0.021519523}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 243
+    - vertex: {x: 0.009015366, y: 0.011134654, z: -0.021520184}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 244
+    - vertex: {x: 0.008731067, y: 0.014367849, z: -0.021520104}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 245
+    - vertex: {x: 0.009373806, y: 0.014429539, z: -0.021520281}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 246
+    - vertex: {x: 0.009679846, y: 0.011162907, z: -0.021520363}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 247
+    - vertex: {x: 0.007882051, y: 0.016986907, z: -0.021519868}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 248
+    - vertex: {x: 0.008452609, y: 0.017134577, z: -0.02152002}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 249
+    - vertex: {x: 0.008731067, y: 0.014367878, z: -0.021520106}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 250
+    - vertex: {x: 0.0090153515, y: 0.0111346245, z: -0.021520179}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 251
+    - vertex: {x: 0.007882059, y: 0.016986936, z: -0.02151987}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 252
+    - vertex: {x: -0.00924094, y: 0.0033361316, z: -0.021515224}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 253
+    - vertex: {x: -0.009235635, y: -0.00026768446, z: -0.0215152}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 254
+    - vertex: {x: -0.009903125, y: -0.0002911985, z: -0.021515023}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 255
+    - vertex: {x: -0.009908482, y: 0.0033126771, z: -0.021515034}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 256
+    - vertex: {x: -0.009214662, y: -0.0038789213, z: -0.021515202}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 257
+    - vertex: {x: -0.009882078, y: -0.0039023757, z: -0.021515017}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 258
+    - vertex: {x: -0.009235635, y: -0.00026768446, z: -0.021515206}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 259
+    - vertex: {x: -0.00924094, y: 0.0033361316, z: -0.021515219}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 260
+    - vertex: {x: -0.009214662, y: -0.0038789213, z: -0.021515202}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 261
+    - vertex: {x: -0.0072382838, y: 0.0034065843, z: -0.021515764}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 262
+    - vertex: {x: -0.0072331578, y: -0.00019720197, z: -0.021515755}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 263
+    - vertex: {x: -0.007212423, y: -0.0038083494, z: -0.021515755}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 264
+    - vertex: {x: -0.0072124153, y: -0.0038083196, z: -0.021515748}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 265
+    - vertex: {x: -0.0072331727, y: -0.00019723177, z: -0.021515753}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 266
+    - vertex: {x: -0.0072382838, y: 0.0034065843, z: -0.021515757}
+      normal: {x: -0, y: 0, z: -0}
+      tangent: {x: 0, y: 0, z: 0}
+      index: 267
+    shapes:
+    - firstVertex: 0
+      vertexCount: 268
+      hasNormals: 0
+      hasTangents: 0
+    - firstVertex: 268
+      vertexCount: 268
+      hasNormals: 0
+      hasTangents: 0
+    channels:
+    - name: "\u57FA\u578B"
+      nameHash: 3964918490
+      frameIndex: 0
+      frameCount: 1
+    - name: sorrow
+      nameHash: 2639362446
+      frameIndex: 1
+      frameCount: 1
+    fullWeights:
+    - 100
+    - 100
+  m_BindPose:
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.0005037636
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.0073813684
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099531
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.000014686957
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.040204473
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099532
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.000014686966
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.049510647
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099532
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.000014686956
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.06926842
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099531
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.000014686902
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.17845818
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099534
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.000014686896
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.1878888
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099534
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.15716067
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.6096704
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.025641946
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.17898983
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.5837563
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.09214352
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.21428372
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.49679643
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.13548063
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.04517871
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.10000846
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.11259504
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.046480436
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.091714345
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.18456429
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.09738598
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.08148748
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.22890688
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.16489172
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.09458367
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.19800536
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.22596234
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.13135417
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.13985837
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.16117837
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.6096704
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.025641987
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.18300752
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.5837563
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.09214356
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.2183014
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.4967964
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: -0.13548067
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.016157929
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.21421556
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099532
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.044652235
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.2077379
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099534
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.07823026
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.20567271
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099533
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.11421054
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.20527771
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099534
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.018789923
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.21290681
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099534
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.045597393
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.20748383
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099531
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.07869833
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.20495439
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099527
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.121895954
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.20272604
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099519
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.030964747
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.13012598
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099539
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.031029284
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.09728642
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099539
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: 0.032012902
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.061963376
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099538
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.03379333
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.12999381
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099531
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.033676025
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.09735508
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099531
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  - e00: 1
+    e01: 0
+    e02: -0
+    e03: -0.034513563
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -0.06201541
+    e20: 0
+    e21: -0
+    e22: 1
+    e23: 0.009099529
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB:
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: -0.08730944, y: 0.107509255, z: 0.02548893}
+    m_Max: {x: -0.0639996, y: 0.15641978, z: 0.05667778}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  - m_Min: {x: Infinity, y: Infinity, z: Infinity}
+    m_Max: {x: -Infinity, y: -Infinity, z: -Infinity}
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 0
+  m_IndexFormat: 1
+  m_IndexBuffer: 020000000100000000000000030000000200000000000000050000000400000001000000020000000500000001000000060000000200000003000000070000000600000003000000080000000500000002000000060000000800000002000000000000000a000000090000000b0000000000000009000000010000000c0000000a00000000000000010000000a000000040000000d0000000c00000001000000040000000c0000000f0000000e0000000d000000040000000f0000000d000000100000000f0000000400000005000000100000000400000011000000100000000500000008000000110000000500000012000000110000000800000013000000120000000800000013000000080000000600000014000000130000000600000014000000060000000700000015000000140000000700000015000000070000001600000017000000150000001600000007000000030000001800000016000000070000001800000003000000000000000b00000018000000030000000b0000001b0000001a000000190000001c0000001b000000190000001e0000001d0000001a0000001b0000001e0000001a0000001f0000001b0000001c000000200000001f0000001c000000210000001e0000001b0000001f000000210000001b0000001900000023000000220000002400000019000000220000001a0000002500000023000000190000001a000000230000001d00000026000000250000001a0000001d000000250000002800000027000000260000001d000000280000002600000029000000280000001d0000001e000000290000001d0000002a000000290000001e000000210000002a0000001e0000002b0000002a000000210000002c0000002b000000210000002c000000210000001f0000002d0000002c0000001f0000002d0000001f000000200000002e0000002d000000200000002e000000200000002f000000300000002e0000002f000000200000001c000000310000002f00000020000000310000001c0000001900000024000000310000001c000000240000003400000033000000320000003500000034000000320000003700000036000000330000003400000037000000330000003800000034000000350000003900000038000000350000003a0000003700000034000000380000003a00000034000000320000003c0000003b0000003d000000320000003b000000330000003e0000003c00000032000000330000003c000000360000003f0000003e00000033000000360000003e00000041000000400000003f00000036000000410000003f0000004200000041000000360000003700000042000000360000004300000042000000370000003a000000430000003700000044000000430000003a00000045000000440000003a000000450000003a0000003800000046000000450000003800000046000000380000003900000047000000460000003900000047000000390000004800000049000000470000004800000039000000350000004a00000048000000390000004a00000035000000320000003d0000004a000000350000003d0000004d0000004c0000004b0000004e0000004d0000004b000000500000004f0000004c0000004d000000500000004c000000510000004d0000004e00000052000000510000004e00000053000000500000004d00000051000000530000004d0000004b0000005500000054000000560000004b000000540000004c00000057000000550000004b0000004c000000550000004f00000058000000570000004c0000004f000000570000005a00000059000000580000004f0000005a000000580000005b0000005a0000004f000000500000005b0000004f0000005c0000005b00000050000000530000005c000000500000005d0000005c000000530000005e0000005d000000530000005e00000053000000510000005f0000005e000000510000005f0000005100000052000000600000005f00000052000000600000005200000061000000620000006000000061000000520000004e000000630000006100000052000000630000004e0000004b00000056000000630000004e000000560000006600000065000000640000006700000066000000640000006900000068000000650000006600000069000000650000006a00000066000000670000006b0000006a000000670000006c00000069000000660000006a0000006c00000066000000640000006e0000006d0000006f000000640000006d00000065000000700000006e00000064000000650000006e0000006800000071000000700000006500000068000000700000007300000072000000710000006800000073000000710000007400000073000000680000006900000074000000680000007500000074000000690000006c000000750000006900000076000000750000006c00000077000000760000006c000000770000006c0000006a00000078000000770000006a000000780000006a0000006b00000079000000780000006b000000790000006b0000007a0000007b000000790000007a0000006b000000670000007c0000007a0000006b0000007c00000067000000640000006f0000007c000000670000006f0000007f0000007e0000007d000000800000007f0000007d00000082000000810000007e0000007f000000820000007e000000830000007f0000008000000084000000830000008000000085000000820000007f00000083000000850000007f0000007d0000006000000062000000860000007d000000620000007e0000005f000000600000007d0000007e00000060000000810000005e0000005f0000007e000000810000005f000000870000005d0000005e00000081000000870000005e0000008800000087000000810000008200000088000000810000008900000088000000820000008500000089000000820000007200000089000000850000007100000072000000850000007100000085000000830000007000000071000000830000007000000083000000840000006e00000070000000840000006e000000840000008a0000006d0000006e0000008a00000084000000800000008b0000008a000000840000008b000000800000007d000000860000008b00000080000000860000008e0000008d0000008c0000008f0000008e0000008c00000091000000900000008d0000008e000000910000008d000000920000008e0000008f00000093000000920000008f00000094000000910000008e00000092000000940000008e0000008c0000000b00000009000000950000008c000000090000008d000000960000000b0000008c0000008d0000000b0000009000000097000000960000008d00000090000000960000009800000017000000970000009000000098000000970000009900000098000000900000009100000099000000900000009a0000009900000091000000940000009a000000910000009b0000009a00000094000000580000009b0000009400000058000000940000009200000057000000580000009200000057000000920000009300000055000000570000009300000055000000930000009c0000009d000000550000009c000000930000008f0000009e0000009c000000930000009e0000008f0000008c000000950000009e0000008f00000095000000a1000000a00000009f000000a2000000a10000009f000000a4000000a3000000a0000000a1000000a4000000a0000000a5000000a1000000a2000000a6000000a5000000a2000000a7000000a4000000a1000000a5000000a7000000a10000009f0000001500000017000000980000009f00000017000000a000000014000000150000009f000000a000000015000000a30000001300000014000000a0000000a300000014000000a80000001200000013000000a3000000a800000013000000a9000000a8000000a3000000a4000000a9000000a3000000aa000000a9000000a4000000a7000000aa000000a40000005d000000aa000000a70000005c0000005d000000a70000005c000000a7000000a50000005b0000005c000000a50000005b000000a5000000a60000005a0000005b000000a60000005a000000a60000009a0000009b0000005a0000009a000000a6000000a2000000990000009a000000a600000099000000a20000009f0000009800000099000000a200000098000000ad000000ac000000ab000000ae000000ad000000ab000000b0000000af000000ac000000ad000000b0000000ac000000b1000000ad000000ae000000b2000000b1000000ae000000b3000000b0000000ad000000b1000000b3000000ad000000ab000000b5000000b4000000b6000000ab000000b4000000ac000000b7000000b5000000ab000000ac000000b5000000af000000b8000000b7000000ac000000af000000b70000009500000009000000b8000000af00000095000000b80000009e00000095000000af000000b00000009e000000af0000009c0000009e000000b0000000b30000009c000000b00000009d0000009c000000b3000000b90000009d000000b3000000b9000000b3000000b1000000ba000000b9000000b1000000ba000000b1000000b2000000bb000000ba000000b2000000bb000000b2000000bc000000bd000000bb000000bc000000b2000000ae000000be000000bc000000b2000000be000000ae000000ab000000b6000000be000000ae000000b6000000c1000000c0000000bf000000c2000000c1000000bf000000c4000000c3000000c0000000c1000000c4000000c0000000c5000000c1000000c2000000c6000000c5000000c2000000c7000000c4000000c1000000c5000000c7000000c1000000bf000000c800000012000000a8000000bf00000012000000c0000000c9000000c8000000bf000000c0000000c8000000c3000000ca000000c9000000c0000000c3000000c9000000cb00000030000000ca000000c3000000cb000000ca000000cc000000cb000000c3000000c4000000cc000000c3000000cd000000cc000000c4000000c7000000cd000000c400000072000000cd000000c70000008900000072000000c700000089000000c7000000c50000008800000089000000c500000088000000c5000000c60000008700000088000000c600000087000000c6000000aa0000005d00000087000000aa000000c6000000c2000000a9000000aa000000c6000000a9000000c2000000bf000000a8000000a9000000c2000000a8000000d0000000cf000000ce000000d1000000d0000000ce000000d3000000d2000000cf000000d0000000d3000000cf000000d4000000d0000000d1000000d5000000d4000000d1000000d6000000d3000000d0000000d4000000d6000000d0000000ce000000d700000027000000d8000000ce00000027000000cf000000d9000000d7000000ce000000cf000000d7000000d2000000da000000d9000000cf000000d2000000d9000000dc000000db000000da000000d2000000dc000000da000000dd000000dc000000d2000000d3000000dd000000d2000000de000000dd000000d3000000d6000000de000000d3000000df000000de000000d6000000e0000000df000000d6000000e0000000d6000000d4000000e1000000e0000000d4000000e1000000d4000000d5000000e2000000e1000000d5000000e2000000d5000000e3000000e4000000e2000000e3000000d5000000d1000000e5000000e3000000d5000000e5000000d1000000ce000000d8000000e5000000d1000000d8000000e8000000e7000000e6000000e9000000e8000000e6000000eb000000ea000000e7000000e8000000eb000000e7000000ec000000e8000000e9000000ed000000ec000000e9000000ee000000eb000000e8000000ec000000ee000000e8000000e60000002a0000002b000000ef000000e60000002b000000e7000000f00000002a000000e6000000e70000002a000000ea00000028000000f0000000e7000000ea000000f0000000d80000002700000028000000ea000000d800000028000000e5000000d8000000ea000000eb000000e5000000ea000000e3000000e5000000eb000000ee000000e3000000eb000000e4000000e3000000ee00000079000000e4000000ee00000079000000ee000000ec0000007800000079000000ec00000078000000ec000000ed0000007700000078000000ed00000077000000ed000000f1000000f200000077000000f1000000ed000000e9000000f3000000f1000000ed000000f3000000e9000000e6000000ef000000f3000000e9000000ef000000f6000000f5000000f4000000f7000000f6000000f4000000f9000000f8000000f5000000f6000000f9000000f5000000fa000000f6000000f7000000fb000000fa000000f7000000fc000000f9000000f6000000fa000000fc000000f6000000f40000002e00000030000000cb000000f400000030000000f50000002d0000002e000000f4000000f50000002e000000f80000002c0000002d000000f5000000f80000002d000000ef0000002b0000002c000000f8000000ef0000002c000000f3000000ef000000f8000000f9000000f3000000f8000000f1000000f3000000f9000000fc000000f1000000f9000000f2000000f1000000fc00000075000000f2000000fc00000075000000fc000000fa0000007400000075000000fa00000074000000fa000000fb0000007300000074000000fb00000073000000fb000000cd0000007200000073000000cd000000fb000000f7000000cc000000cd000000fb000000cc000000f7000000f4000000cb000000cc000000f7000000cb000000ff000000fe000000fd00000000010000ff000000fd0000000201000001010000fe000000ff00000002010000fe00000003010000ff000000000100000401000003010000000100000501000002010000ff0000000301000005010000ff000000fd00000006010000db000000dc000000fd000000db000000fe0000000701000006010000fd000000fe00000006010000010100000801000007010000fe0000000101000007010000b6000000b40000000801000001010000b600000008010000be000000b60000000101000002010000be00000001010000bc000000be0000000201000005010000bc00000002010000bd000000bc0000000501000009010000bd000000050100000901000005010000030100000a01000009010000030100000a01000003010000040100000b0100000a010000040100000b01000004010000de000000df0000000b010000de0000000401000000010000dd000000de00000004010000dd00000000010000fd000000dc000000dd00000000010000dc000000
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 268
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 1
+      offset: 0
+      format: 0
+      dimension: 4
+    - stream: 1
+      offset: 16
+      format: 0
+      dimension: 2
+    - stream: 1
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 2
+      offset: 0
+      format: 0
+      dimension: 4
+    - stream: 2
+      offset: 16
+      format: 8
+      dimension: 4
+    m_DataSize: 25728
+    _typelessdata: bff392bd35fdad3e202c423d885aeb3c3377443d7d997f3fe6e47fbfc0a217396691eb3c000080bfcf1592bd785cac3e167f423dd55ef23cad0f9c3c69d77f3f4de37fbf6e241d389968f23c000080bf41249bbd3b4eac3e6bbb423d1cc88bb9fa3d8c3c65f67f3fffff7fbf842a3f35fdce8bb9000080bf5d369bbdc9fead3e8561423d15b9b2ba1dcb403d4eb77f3ff0ff7fbf148f7fb6d3e5b2ba000080bfb6a591bde05daa3e279e423d5f82f23c2b90af3b56e27f3f47e37fbf9be748363b83f23c000080bf9a0f9bbd6d49aa3e9ddc423d867b0a39fca8953b52ff7f3f000080bfab8b81b5147d0a39000080bf2e32a4bda533ac3e9881423d6dc3f8bc87f9963ca5d67f3fc4e17fbf5d33fbb715cdf8bc000080bf4077a3bdfbd7ad3e6b2e423d67c600bd711c423def957f3f89df7fbf859843b82ae900bd000080bf7279a4bd7133aa3ec6a0423d48ddf0bcdc0e9c3bebe27f3faae37fbf16f0d9b6ebddf0bc000080bfd4448ebd39e2ae3ee445413d7c2f923d6651ee3d779a7d3f52577fbfb50b773c4b8f8f3d000080bffe3d8cbd3ef5ad3ed590413d1a96a83d4da5853d6a957e3f4a217fbf942f1d3b36a0a83d000080bf888f93bdbb29af3e538e413d1cf00b3d7df7f83d66f37d3fbad97fbfebf1613b13410b3d000080bf7a938abd3567ac3e31cd413d1a1caa3da40be03cee047f3f7c1d7fbf3f64863ab81daa3d000080bfcad889bdaf6eaa3eabe5413d5bbba93d4e6a033c6d1c7f3f8a1e7fbfdba197398abba93d000080bfb0ab89bdfc40a83e2ce9413d1be6a83d3e70cd3aac207f3fc1207fbfe232cf3723e6a83d000080bf7f8391bd4d2fa83e99a2423df0d5f13c3b76703a69e37f3f70e37fbf5d748936f4d5f13c000080bfbdfa9abdf919a83e5de1423d4ebe2a3929c8453afbff7f3f000080bf4a71ccb68dbf2a39000080bffe71a4bda304a83e3ba5423dea94eebce259fc3933e47f3f33e47fbf81182337ed94eebc000080bfda49acbdf8f2a73efbed413d74f5a7bdd04610393e237f3f38237fbf5870393a7df5a7bd000080bf5746acbd1521aa3e73ea413d28d1a9bd0b3bd53bec1c7f3f4c1e7fbfec464d39bed2a9bd000080bf09b4abbd8c1cac3ecad1413daed2acbda95ad33c59007f3f3c167fbf4d09e7ba94c9acbd000080bf0a2baabdc9b1ad3efd94413dd489b0bd942b823d0e877e3f030c7fbf28d3dcbb2e04b0bd000080bf73f5a2bd0507af3e7890413d42172dbd041ff73d2be67d3f15c57fbf8ad7e4ba037f2dbd000080bff338a8bdb8a7ae3e7e49413dc3eda0bddc34ea3d12867d3fae347fbfa9c35dbca2cb9ebd000080bf4c449bbd4542af3e68b3413d2d2085bbd977f83d5a1b7e3f75ff7fbf568184b9ab1a85bb000080bfd69191bd473e9d3e3a9e423d6ea9f53cfb12b5bb87e17f3f86e27fbf1e6c51b73eaaf53c000080bfd40e92bd71449b3e2f7f423dea8ffd3c6567a0bc07d47f3f97e07fbf2ab704b8109bfd3c000080bf131f9bbdf4299b3e83bb423da4075b3afc488ebc17f67f3ffaff7fbfe4bb45b53e0f5b3a000080bf14fd9abd4d289d3eafdc423dd016e539f27c97bb4bff7f3ffeff7fbf67e001b63d16e539000080bf9cfc92bd1ba6993e3e2c423d992b033d4c3749bd378f7f3f50de7fbf648281b80251033d000080bfb7419bbd9d7f993ea461423da455003b61f343bdd6b47f3fe0ff7fbf9b5d0837d581003b000080bf352ea4bd9d1b9b3eb281423dd2d6edbcaa3297bc35d97f3f5de47fbf3cd9fc3707e0edbc000080bf3168a4bdd7139d3ed8a0423dd0e6edbcc5739abba2e37f3f5ce47fbfacba7d3756e7edbc000080bf2483a3bddf80993e892e423d741be5bc83fa44bd839a7f3f51e67fbf9fb308393b52e5bc000080bfe29289bd4d799f3e38e9413d5739a93de036c5bad21f7f3fe41f7fbf2c496bb85839a93d000080bfccc389bd9f509d3ebce5413d95f6aa3dfe9a0bbcde187f3f401b7fbffd76a3b9c8f6aa3d000080bf7a6b91bd9f679f3ea6a2423d8f26f33c2f5a6bba19e37f3f20e37fbf176cebb69226f33c000080bff08a8abd735b9b3e48cd413d34f4ad3daafbe9bc56f87e3f1b137fbfefb28eba1af6ad3d000080bf83448cbdf1cb993ef390413d2bb8b13d92078abd35737e3f6e087fbf1ae329bb3dc4b13d000080bf95568ebdc0d9983e0446413d6381a13d3be1f2bdf3637d3f6b337fbf475d58bc3b6b9f3d000080bf4ba693bdc67b983e758e413d52b62f3d8184fdbd23cb7d3fabc37fbff25fa5bbd97e2e3d000080bf915e9bbd3041983e8bb3413d08f39b3b6e96fcbde60a7e3f41ff7fbfe92ba3b9b6e19b3b000080bf340fa3bd0d59983e9990413dabea08bdde87fabde4ee7d3f5cdb7fbfe0575e3b783d08bd000080bfb34fa8bd3b9f983ea149413d522391bd6ae6edbd719e7d3fbf597fbf3fa2743c1f8b8ebd000080bf1137aabd7888993e1c95413df69fa7bdc72f82bd209f7e3f96237fbfde6d173c77c1a6bd000080bf05b1abbdc4109b3ee4d1413debe2a8bde686cfbcaf0b7f3fb2207fbf5f46773b88bea8bd000080bf2236acbd04039d3e85ea413d479ca8bd3bbdc8bb48207f3f82217fbf8260853acf99a8bd000080bfdf5ba4bdf63c9f3e47a5423dc5e3ecbcedc7d8b997e47f3f98e47fbf0209be36c5e3ecbc000080bf8434acbd472b9f3e07ee413dbaaca7bdec0228b9fc237f3ff9237fbf52d30f3aacaca7bd000080bfaae39abd4c529f3e69e1423dd864d83928a331bafbff7f3fffff7fbf64f51c37b565d839000080bfd07091bd2ffba53e9ca2423da108f23c1dc15a3963e37f3f64e37fbfb703bfb6a208f23c000080bf226491bd31c9a33e9fa2423d511bf23c554ede3860e37f3f5fe37fbfec90a436501bf23c000080bff8db9abddbb3a33e63e1423d5221973977515236ffff7f3fffff7fbfbec9133751219739000080bf5fe89abddae5a53e5fe1423d1dc69339140c9c36ffff7f3fffff7fbf6cecc5b61ec69339000080bf206191bd5798a13ea4a2423d0c33f23c892140b859e37f3f5ae37fbf70cd03370d33f23c000080bf2fd99abd0283a13e64e1423d574b9a3932d7af35ffff7f3fffff7fbf5b35d336574b9a39000080bfd153a4bd889ea33e3fa5423d4d4dedbce678c1b87fe47f3f7fe47fbf24cec1b64e4dedbc000080bff15fa4bd83d0a53e3da5423d205eedbc6e4b49b97ce47f3f7ce47fbf468450b5205eedbc000080bf4051a4bdac6da13e42a5423d5840edbcdc9d663882e47f3f82e47fbf02f281b35840edbc000080bfb0ab89bdfc40a83e2ce9413dcef2a83daa3bcd3a8b207f3f9f207fbf37aa6438d0f2a83d000080bfbe9889bddc0ca63e30e9413d9ec9a83dca04193a0a217f3f0c217fbf9a8eaf379ec9a83d000080bf7f8391bd4d2fa83e99a2423d4003f23c126b633a5de37f3f65e37fbfc5ca1bb74c03f23c000080bfd58b89bddfdaa33e32e9413dffcaa83d37539b390a217f3f09217fbf7eea8437ffcaa83d000080bfa58889bd05aaa13e35e9413d92cea83dbba005b9ff207f3fff207fbf5f0c813392cea83d000080bfe29289bd4d799f3e38e9413deb3fa93d38a5c4bac11f7f3fd31f7fbf1fa952b8ed3fa93d000080bf7a6b91bd9f679f3ea6a2423d38d0f13c4cb430ba6ee37f3f71e37fbf4686ea363ed0f13c000080bfaae39abd4c529f3e69e1423df20f67396751cfb9feff7f3f000080bfd20ff136b6106739000080bfdf5ba4bdf63c9f3e47a5423d434aedbcaa42bdb97fe47f3f80e47fbfd68ac1b6454aedbc000080bf8434acbd472b9f3e07ee413de2b2a7bdf70729b9ed237f3fec237fbf745303b7e2b2a7bd000080bfc829acbd005ca13e02ee413d3e7fa7bd298b223973247f3f73247fbfb713b5b73e7fa7bd000080bf2b2cacbdda8ca33effed413d9c7da7bdea0e88b977247f3f78247fbfec54aab79d7da7bd000080bf1038acbdd7bea53efded413dc47da7bdb67c0cba74247f3f77247fbf3b4ce437c47da7bd000080bffe71a4bda304a83e3ba5423df292edbcd0078e396ee47f3f6fe47fbfc0806137f592edbc000080bfda49acbdf8f2a73efbed413d37e2a7bdc0b20e3970237f3f6f237fbf7170193737e2a7bd000080bfbdfa9abdf919a83e5de1423d64c3b939e36fa539ffff7f3fffff7fbf21d8e6b6aec3b939000080bff1f392bd35fdad3ed3893c3d95eae63ca66d443d879a7fbf29307fbf880e9b3d4bc0c8bc0000803f92369bbdcafead3eba563c3dcfaaf9ba60c0403d46b77fbfbefa7fbf0c824b3cda4f233b0000803f7e249bbd3c4eac3ed7fc3b3d89f553ba53288c3c62f67fbf24fb7fbf98d7463c1135853a0000803f081692bd785cac3ea8363c3dd3eced3c43fd9b3c77d87fbf70cf7fbfcc7ad33ceadce9bc0000803f7277a3bdfbd7ad3e1e8c3c3d8e1d03bd883c423da6947fbf11a37fbf685734bd1c28f53c0000803f6732a4bda333ac3e2c393c3d6332fdbc47e4963c92d57fbf90e07fbf2fdb26bbdadafc3c0000803fd90f9bbd6e49aa3ea8db3b3d2757d7b92862953b50ff7fbfe6fa7fbfa4454c3c3c20f5390000803ff0a591bddf5daa3e80173c3d3512ee3cc84aaf3b61e37fbf48dc7fbfdb9b813c085aedbc0000803fab79a4bd6f33aa3e1d1a3c3df24df5bc30c79b3be0e17fbf0ada7fbfac57833c5be6f53c0000803ff6448ebd3ae2ae3ebe6e3d3d9803913dfa42ee3d5d9d7dbfe7957dbfaffeff3dcede65bd0000803fae8f93bdbb29af3ec5273d3d4a39093dc998f83d55f67dbf61b57cbff20f233e6af362bc0000803f253e8cbd3df5ad3e41233d3dbd7ba73d669e853d62987ebf17f07ebfcc96393d009fa1bd0000803f77449bbd4542af3ed2043d3dfb2097bbe682f83d061b7ebf0eff7fbff6d90d3b83eca03b0000803f9af5a2bd0507af3ee9293d3d352e2fbd8807f73d19e57dbf33457dbfdce212beb695ce3c0000803f1439a8bdb8a7ae3e59723d3d9007a2bd6e19ea3da8837dbf23de77bf19137bbe03eb483d0000803f332baabdc9b1ad3e6a273d3dbca8b1bd5523823d00847ebf992378bf558b71beea548e3d0000803f33b4abbd8b1cac3e10eb3c3d37c0adbdac01d33ce5fd7ebf410a7fbf8c639dbc28c4ac3d0000803f8446acbd1621aa3e9bd23c3dcfd4aabd894ad33b3d1a7fbf290f7fbfe1809b3cca0dab3d0000803f074aacbdf8f2a73e1dcf3c3d2903a9bd8e72053975207fbf20fd7ebf94a9063df5eda83d0000803f3972a4bda404a83eaf153c3dbe4ff2bc7c16ab3952e37fbf8bd17fbf88c8be3cda4ef23c0000803ffbfa9abdf919a83eecd63b3d3d7e94b967fb093afcff7fbf82fa7fbfca15543c8f0d98390000803fba8391bd4e2fa83e0f133c3ddea4ed3cd7145c3a66e47fbf9cdf7fbf49ee463c088bedbc0000803ff9d889bdad6eaa3ed3cd3c3d9ea0a83dbb54033c5c1f7fbf391a7fbfb8f07e3c9b5ba8bd0000803fddab89bdfb40a83e4eca3c3d07daa73d068ecc3a72237fbf1b1e7fbff810553cd7cba7bd0000803fa5938abd3667ac3e76e63c3d8ce7a83d2ee6df3c2d087fbf98137fbffccfb63c1eaea7bd0000803f109291bd473e9d3e92173c3d0939f13ce11cb5bb95e27fbfffdc7fbff8a6653c50d6f1bc0000803f51fd9abd4d289d3ebadb3b3d58cdddb8c77697bb4cff7fbf01fb7fbf1b464a3c31384c380000803f501f9bbdf3299b3eeffc3b3d1dfc9939fe488ebc1cf67fbf51fb7fbf84b1433cdb6303ba0000803f0c0f92bd72449b3ec0363c3d621df93cb665a0bc1fd57fbf89e17fbf6ae435bb6eb7f8bc0000803f6b68a4bdd8139d3e301a3c3dd858f2bca1739abb96e27fbf9cd97fbf302b8e3cb7a4f13c0000803f6e2ea4bd9d1b9b3e45393c3dea4af2bc653097bc2bd87fbf04ce7fbfcc64d53c7950ee3c0000803fec419bbd9f7f993ed8563c3d909fb93afaed43bdeab47fbf11fb7fbff35c463cb0e802bb0000803fcefc92bd1ca6993ef0893c3dcbf2003d463149bd5f907fbf71a67fbfd91231bd068ff0bc0000803f5583a3bde280993e3c8c3c3d6b8be9bce1f744bd84997fbf3b347fbf5521993d9eaecb3c0000803f0f9389bd4d799f3e5aca3c3dfd11a83d04b4c4bade227fbf570e7fbf59bbcc3c3218a8bd0000803fb56b91bd9f679f3e1b133c3d6545ee3cffb358ba40e47fbf32d87fbfed1b9d3c6e5beebc0000803ffac389bda0509d3ee5cd3c3d06dba93dbe920bbcd31b7fbf1c147fbf174b8a3c8c21aabd0000803fe9e39abd4b529f3ef9d63b3d250d6db925ef0cbafcff7fbf80fa7fbf9833543ceaba65390000803f1a5ca4bdf53c9f3ebc153c3d6acaf1bc11cab9b971e37fbfc4da7fbff477853c1ab6f13c0000803fb134acbd482b9f3e2acf3c3d10cca8bd876330b906217fbfda137fbf309fa43c92c1a83d0000803f5036acbd03039d3eaed23c3d3dcfa9bded4ecabb161d7fbfd0117fbfb2a0a43c7686a93d0000803f30b1abbdc4109b3e2aeb3c3dc22eaabdc3bdcfbc32087fbfa5037fbf8f07f73c4799a83d0000803f3937aabd7788993e88273d3de4b1a8bd431b82bd769c7ebfb1ae7dbf6d1ce43d4782993d0000803fd64fa8bd3b9f983e79723d3da83692bdecd8edbd299c7dbf53a47dbf7491fb3d0c7b693d0000803f5b0fa3bd0e59983e0b2a3d3d5c3f0bbdae92fabd76ed7dbf6fb77cbf7dd4223eccf9683c0000803fbb5e9bbd2f41983ef5043d3dabaf8a3bbaa2fcbddd0a7ebff6fe7fbf45094f3bea9e98bb0000803f71a693bdc67b983ee6273d3d46832d3dedbefdbdc0cb7dbf95627dbf2cc50fbed7b8cabc0000803fab448cbdf1cb993e5f233d3db29db03d4f068abd49767ebf616b7ebf34169bbd3b12a6bd0000803fb9568ebdc0d9983edf6e3d3d3f60a03dd5cef2bd18677dbfb13978bfe39375be238b44bd0000803f1c8b8abd735b9b3e8fe63c3dfad8ac3d74eee9bc59fb7ebfb3157fbf3211ccbb3a8dacbd0000803f0b7191bd30fba53e10133c3dd598ed3cee7a51396ee47fbf03dd7fbf04ac763ca28bedbc0000803f9de89abdd9e5a53eefd63b3d5a8c88b92c1288b6ffff7fbf8bfa7fbf3d5b533c6c8288390000803f35dc9abddcb3a33ef3d63b3d400785b9460e6bb6000080bf82fa7fbf3d1a543c4ffe84390000803f5c6491bd31c9a33e13133c3d2fabed3c9ad5ce386ae47fbf71da7fbf20f18e3c509eedbc0000803f2b60a4bd83d0a53eb3153c3d01cff1bc9f1d52b971e37fbfedd57fbf1a77a63cb0b9f13c0000803f0c54a4bd889ea33eb5153c3d9fbcf1bce544d1b875e37fbf2dd87fbf8c13983c14aef13c0000803f6dd99abd0283a13ef6d63b3d0dbf81b9e17c43b6ffff7fbf74fa7fbf8d1a553c28b781390000803f5c6191bd5798a13e16133c3d9fc3ed3cdd255bb863e47fbf17d97fbf0b26983c29bbedbc0000803f7951a4bdac6da13eb8153c3daeaff1bcfea64d3879e37fbf9ed97fbf9f178e3c27a8f13c0000803fec9889bddc0ca63e51ca3c3d88afa73d9ac3163af3237fbf44167fbfcf18a83c55a0a7bd0000803f3c38acbdd7bea53e20cf3c3d40a9a8bd4ae80eba5f217fbf23057fbff044f13c238ea83d0000803f572cacbdda8ca33e23cf3c3d889fa8bd2ffb8ab97b217fbfca0c7fbf9c61ce3c588ea83d0000803ff629acbd005ca13e26cf3c3d8599a8bd53341b398c217fbf14107fbf2959bd3cc78fa83d0000803fd28889bd05aaa13e57ca3c3d04b3a73dcc810bb9eb237fbf34107fbfd82ec93cc6a7a7bd0000803f028c89bde0daa33e54ca3c3d5fb0a73dc4b49839f3237fbfcd127fbf1ce3bb3c97a1a7bd0000803fc61593bd55ddaf3ecd91403d5b27a03d2643b53eeb946e3fbc167fbf17956a3d6e5b7d3d000080bfde4c9bbd4407b03ea5a3403d18cc51bcf1d4ba3e28536e3f54f97fbf52aa2cbc82a71dbc000080bfc44f9bbd3749b03e1d5c3f3d6df308bd5bdb7f3f1c259137c1d47fbfa2ef08bd90ad68bc000080bfa3a792bdc01ab03eeb5a3f3d77d7753e4783783f800518b871b577bfa10c753ede97a43d000080bfba7ea3bd57b8af3e1694403dcbfed1bdfc8bb33e3d4d6e3fd6787ebf4ac291bd9255a9bd000080bf30f2a3bdc5f3af3e515d3f3d83319abe6c1d743f16b77f38876c72bf181f99be91adf0bd000080bff54c9bbd4407b03e96143e3d1d405abc00d5ba3eab526ebf1feb7ebf752ab7bdb175aabc000080bfdb1593bd55ddaf3e25243e3def1d9f3d7a41b53e00986ebf58f16dbf694eba3e11c5783d000080bfd07ea3bd58b8af3e6d263e3db902d3bdbc89b33e134a6ebf8df061bf0e79edbe60c59dbd000080bffb638cbde639af3eb47d403d4808393ec5a0933e28b9703f94227abff8d0253efb6b0d3e000080bf4c449bbd4542af3e68b3413d133485bb5e85f83d241b7e3f63ff7fbf2cd3feba42d07cbb000080bf73f5a2bd0507af3e7890413d8a1e2dbdf027f73d05e67d3fc5c47fbf7f1e1dbc669d29bd000080bf1421aabddcf6ae3ed681403d17da4bbe6f9a903e4d3b703ff06979bf821e24bece3f22be000080bf4916abbd9c1eaf3e505e3f3d3a2121bf1cee463f5c049338dca83fbf103c1bbfe42e89be000080bf2821aabddcf6ae3e883a3e3d75544cbee494903ea53570bf02349fbe24246dbf04c259be000080bf1439a8bdb8a7ae3e59723d3dac10a2bda022ea3d70837dbf899bb0beb8676fbfa7a7a4bd000080bf0e648cbde639af3e66363e3d097e383ee99a933eadc070bfef0912bf4c3b4f3ff6310e3e000080bff6448ebd3ae2ae3ebe6e3d3d4503913dc84cee3d399d7dbf8ab556bfc2680b3f1a94833b000080bf7a728bbdef65af3eeb593f3d1c98163f31054f3f93fd90b81af44abfe3a3133fa8eb493e000080bf453faebdadbfad3e8697403dc5fb82be46c1213e9e27743f8a7d76bfc2ee04bea77472be000080bf9f5fb0bd3218ac3e10b6403d85d287be7a977b3d9f53763fecc576bf91691bbd13d486be000080bf36efb1bddb1aac3e4c5f3f3d6ecf7abf1b244d3e1e001e3ad957b0bd5735d6be917867bf000080bf3da1afbdc3d0ad3ef55e3f3d14fc61bf968ef03eca2db5392778c7beda473bbffb3a0fbf000080bf2a1eb1bdf116aa3eb3c3403ddfcb86beb5b9723c81f0763f7bf676bf665f373bc4d486be000080bf99bbb2bd1314aa3e6c5f3f3dc4ad7fbfa41f4d3d42dfae39d742c1ba5f58babcf9ee7fbf000080bfb75fb0bd3118ac3e19083e3db22188be59b87b3d904876bf5053713f9fcc44be46ad8bbe000080bf593faebdadbfad3e01263e3dd23983be8bbf213e5c1f74bfcd503a3f94211ebfed8998be000080bf421eb1bdf116aa3eb0fa3d3d380387bef4bd713c01e976bf3fed763f6cc1653c6be986be000080bf2228b1bdfde7a73ea8c5403d4c3585be976656b9162f773f812c77bf47dd143ca73385be000080bf98c7b2bd56e4a73e745f3f3df0ff7fbfc248aeba3f508339832bc1b9eb22b73d72f97ebf000080bf3a28b1bdfee7a73ec9f83d3d147a85be55d26eb9cf2577bfd3a3763ff015833ddb3585be000080bf1f0185bd5d7aaa3e93bd403d317c863e9342a13ca8f5763f530077bf1d40693ced5b863e000080bf80e885bde977ac3e28b0403d5160863eb0a9883d386f763f69d076bfa26b733d5979843e000080bf8a5984bd9b81ac3ef6583f3d5b66793fce05673e8896d7b9f3b201bee1660c3f0698533f000080bfda6383bdc87eaa3ed8583f3db75a7f3feb5b913dc486c0b9406f4fbce2683b3ebca77b3f000080bfd62b88bd8115ae3e3e92403d5c897c3ec6a6273ee186743f3ab876bf2f79143e2c5a653e000080bfb2cb86bdcf2cae3e49593f3db3625d3f248c003f096391b9d049e2becaec423f47cef23e000080bf98e885bde977ac3e32023e3da6ed853e318f883d0d7f76bf60a46c3f0d138a3ecd228a3e000080bf370185bd5e7aaa3e90f43d3d5d43863e4193a13c57fd76bfdd44763fbbd3963d6aa4863e000080bfea2b88bd8115ae3eb7203e3d2e047c3ef8a8273e608f74bfdcfd143f9b60433f02bd8f3e000080bfb0ab89bdfc40a83e2ce9413d59f2a83d447bcd3a8b207f3f9d207fbf2c0c513abdf1a83d000080bfcad889bdaf6eaa3eabe5413d3ed4a93d8b76033c291c7f3f3a1e7fbf3819033b2dcda93d000080bf7ccd84bdf34ba83e7fbf403dd475853ebf088d3bc125773fbe2577bf8e9fb93b8372853e000080bf7a938abd3567ac3e31cd413d0a14aa3d8f04e03c06057f3f9d1c7fbfbc52003c0db3a93d000080bffe3d8cbd3ef5ad3ed590413deea7a83d4eb0853d23957e3f1a1b7fbf89a89d3c5b6aa63d000080bf253e8cbd3df5ad3e41233d3da38ba73dcaa5853d29987ebf41d2713f8152a03e3f38c93d000080bfa5938abd3667ac3e76e63c3d7604a93db9ffdf3cda077fbfb6537d3f6d22ee3daf6cae3d000080bff9d889bdad6eaa3ed3cd3c3dabaea83dea5c033c381f7fbf3eed7e3f96d4203d3f33a93d000080bf94cd84bdf44ba83e9ff23d3db231853ec8308d3bf02e77bfc407773f2c810c3da730853e000080bfddab89bdfb40a83e4eca3c3d54d5a73dd636cc3a7c237fbfee167f3fd214a03c16dda73d000080bf1f2e83bd9b4fa83ed6583f3d3bf77f3f8af9853c0e039ab9f78455bad2ad8a3d8f697f3f000080bf8116b1bdddb3a53eabc5403dc9d884be8cb7ddba6f3b773f773977bf4bd10b3cc5d584be000080bfc20ab1bde181a33eaec5403dc6d084be75d354ba953c773ff13a77bf4af1f43b11cf84be000080bf51aab2bd3a7ea33e785f3f3db0ff7fbfd91e49bbd204753938b4f4b956f19b3dbb417fbf000080bf06b6b2bd35b0a53e765f3f3d9ffe7fbfcb81d4bb6aea8139034459bab3cdb73d82f77ebf000080bf7c08b1bd0651a13eb2c5403d0fca84be6ebbff39803d773f093c77bfbb69db3bb7c984be000080bf15a8b2bd5d4da13e7c5f3f3ddeff7fbf2e4a013babf07639897ce5b84980823dd07a7fbf000080bfd90ab1bde281a33ecef83d3df31485be8b5a56ba6c3377bfbada763f18e8573d0deb84be000080bf9a16b1bdddb3a53ecbf83d3d621e85becec0deba123277bf82be763f86a9753dfded84be000080bf9408b1bd0651a13ed1f83d3d080f85beb175fd393b3477bfb3ea763fa6ef453d48e484be000080bf1038acbdd7bea53efded413de78aa7bd95470cba53247f3f4b247fbf05d0913a918aa7bd000080bf2b2cacbdda8ca33effed413d068ba7bd7c5988b954247f3f4d247fbf308a803adf8aa7bd000080bfc829acbd005ca13e02ee413dcb77a7bd1162213988247f3f80247fbf09bc703ad877a7bd000080bf4a13b1bd4f209f3eb5c5403d2c0c85be3fa32f399f34773f243377bfc0dfde3b870b85be000080bfeab2b2bda61c9f3e805f3f3dfaff7fbf39c8563ab78572398e4a3bb9da75823de57a7fbf000080bf6213b1bd4f209f3ed5f83d3de55185be429f1d393b2b77bf0ee5763fc905413d152b85be000080bfaf3288bd6bbe993e5a92403de4d2823e81792cbe99b7733f39a276bf4fd101beabcf713e000080bf78df85bde55f9b3e41b0403d1426883e03a38fbd0b21763f76bd76bf98781bbdaf11873e000080bf895084bd555d9b3e0e593f3d5b57793f510868be6a3380b9d5cacabd9e6adabe4525663f000080bf3dd386bda7ad993e66593f3da8ca5e3f8530fcbe66257ab94f61d0bead2838bf991a103f000080bf7deb84bdc75a9d3ea6bd403d672a873eb006aebcb4db763f58e976bf4bc0c53a3a36873e000080bf084e83bda95d9d3eeb583f3d9d507f3ffbba95bd8e7c64b9e69671bb142a5abd87a27f3f000080bf90df85bde55f9b3e4a023e3df7fe873e3cc68fbd202676bf7041713fccf943be5b728c3e000080bfc33288bd6bbe993ed5203e3d8795823ef6832cbe5ebf73bf0be9383f32171fbfb65c9b3e000080bf96eb84bdc75a9d3ea2f43d3d2016873e8f96adbc90de76bf89ed763fa8ed0f3c0405873e000080bf83448cbdf1cb993ef390413d6cc0b13d860f8abd0b737e3f4e077fbfa2c74abce56fb03d000080bf50798cbdf18b983ed57d403da4334b3e4e7095be76866f3f419979bf49f81fbe65d8213e000080bff08a8abd735b9b3e48cd413d86f2ad3d62f0e9bc5cf87e3f2e137fbf72d434bb58dbad3d000080bfccc389bd9f509d3ebce5413de206ab3d7da80bbcb2187f3f031b7fbfeb034d3af10bab3d000080bfe29289bd4d799f3e38e9413d823aa93d40cec4bacd1f7f3fd51f7fbfbedd8c3a623ba93d000080bf30b484bd48849f3e8dbf403df8ad853e3f6486bb391e773f771c77bf3f18f53b2fb1853e000080bfaa1483bdef879f3ee3583f3db6f87f3fbe4b74bcc066a1b911169b3a1694703dd08e7f3f000080bf4ab484bd48849f3eacf23d3d9e68853ee40986bb992777bf33d9763f8e17513df321853e000080bf0f9389bd4d799f3e5aca3c3d201da83d921fc5bac1227fbf52f27e3f21561e3da1dea73d000080bffac389bda0509d3ee5cd3c3d2eeca93d62980bbca61b7fbfc31d7f3f0fbd0ebb5af7a93d000080bf1c8b8abd735b9b3e8fe63c3d0ae4ac3de5fde9bc37fb7ebf46347c3f9ffa16beccaab33d000080bfab448cbdf1cb993e5f233d3dbaafb03dd5118abdfd757ebf7c764f3fd85813bfcb00e03d000080bf66798cbdf28b983e88363e3d1cad4a3e5a6f95bebc8d6fbf4005a8be26566bbff4875e3e000080bfb9568ebdc0d9983edf6e3d3d2373a03d99eaf2bd7e667dbf9998bebeeeaf6cbfa48da63d000080bf9a898bbddb64983e0d5a3f3daf7d1d3fbcd249bfbb5e91b9436f42bfddbf17bf3129893e000080bf33a1a3bd4aa8973e3894403df5d09dbd03a8b6be12576e3f731e7fbfcb15663d07b079bd000080bf95709bbd537f973ec8a3403d3438613c7852bdbe5ed46d3f8bf87fbf3ae931bc33962b3c000080bfa5769bbd6a3e973e435c3f3dd16dfe3c63e07fbf3addf83704da7fbf9c66febcf27c643c000080bfaa17a4bdd36b973e755d3f3d96c676be777478bf30e13438469e77bfe3f0753e6af4a7bd000080bff03493bd4acd973ef191403d1a7fd23d5514b7be329f6d3fc57b7ebf00848fbd7925aa3d000080bf96c992bdd292973e0e5b3f3d5e4e963e65b874bf5cb675b92c0b73bf7e4a95be512def3d000080bfab709bbd537f973ebc143e3d291c593c3643bdbee0d76dbf07f67ebf4368b3bd3228a93c000080bf48a1a3bd4aa8973e91263e3da4e19ebdbea7b6be4a546ebf457d6dbf4b5abc3e946282bd000080bf063593bd4acd973e4a243e3d1a7fd13dd01db7bee9a06dbf016063bf90f5e7bedb099d3d000080bf3f3caabde348983ef781403d38b338bee03e93be39cc703f9f2f7abf6365243e4ba30dbe000080bf915e9bbd3041983e8bb3413db2109c3b16a7fcbda40a7e3f32ff7fbf5f4000bb654b953b000080bf553caabde348983eaa3a3e3d713139beaa4093bee3c570bfd9b50dbfdaf8513f22d513be000080bfd64fa8bd3b9f983e79723d3d404092bde4f0edbdbb9b7dbf9cb556bfec680b3f7a515fbb000080bfb033abbd841d983e735e3f3dfee817bf790e4ebfde1abd3878d049bfe1c6143f20c84ebe000080bfac0eb1bd57f79c3ec9c3403de02b86becf3b5dbc8b07773fbe0977bfe425743cbd1186be000080bfb15db0bd2a009b3e29b6403db03e86be2d6075bd3591763f9ad076bfaa85723d817e84be000080bfd9edb1bd91f69a3e645f3f3deea77abf472350be49606539ee6de6bd66850a3f9f5955bf000080bf5dacb2bdf1f29c3e7f5f3f3df0b27fbff99246bd81671539267c0abc925b2f3e87357cbf000080bf2f4daebd9268993ea597403db1d27cbed96922beafba743f51ad76bf573a143e163e66be000080bf66b0afbd9651993e135f3f3d6b705fbf37e3f9bef8128139b20cdbbe8bcd433fce96f6be000080bfc95db0bd29009b3e31083e3d425186beea1475bdf88e76bfaae06c3f8c08893e8e8e89be000080bfc30eb1bd58f79c3ec3fa3d3deb6986be4c3d5dbc1dff76bf5426763f6351a43d218786be000080bf454daebd9168993e1f263e3db64d7dbe5c5922be6ab374bf9a2b183f7c15413fcacf8ebe000080bf06aa84bdfdb4a13e8abf403d4551853eb706d3b94f2b773f842977bfd291f33bb550853e000080bf53ad84bdd7e5a33e84bf403d7d44853e1dd3773a022d773fb32b77bf0782dd3bea42853e000080bfdb0d83bd80e9a33edb583f3d8eff7f3f98ef713b34b89db91e983038bf328f3d9a5f7f3f000080bf860a83bda5b8a13ede583f3dedff7f3f204bbfba5709a2b9354fd839066e923d44587f3f000080bf61ba84bdd617a63e83bf403d0e3b853e505ef33a322e773f6c2d77bff612be3b2d39853e000080bff51a83bd7d1ba63ed8583f3d51fe7f3f2af4ea3b5f0d9db9c8dd23b95f0f823db67b7f3f000080bf6cad84bdd7e5a33ea4f23d3d79ff843eedb5753a4d3677bfd5ed763f28f9423d8ade843e000080bf1faa84bdfdb4a13ea8f23d3d1f0c853e433cd7b9a03477bf7ee0763fd897533df6db843e000080bf7aba84bdd617a63ea3f23d3dc3f5843eae4ff23a853777bfd602773fa73e253d8de3843e000080bfa58889bd05aaa13e35e9413d28f3a83d8d4409b9a0207f3f96207fbf3c31813a32f3a83d000080bfd58b89bddfdaa33e32e9413daed7a83dfc2f9b39e6207f3fe1207fbf24f1693a87d7a83d000080bfbe9889bddc0ca63e30e9413d29d8a83dbcc0193ae4207f3fe2207fbf125e4a3aead7a83d000080bfec9889bddc0ca63e51ca3c3d2eb9a73daea8173ad9237fbfb4047f3fd199fc3c16aea73d000080bf028c89bde0daa33e54ca3c3d46b8a73d20369739dd237fbf1dfb7e3f7391103dd7a2a73d000080bfd28889bd05aaa13e57ca3c3d62d6a73d9a2c0cb98f237fbff4f37e3fa5651c3d61b4a73d000080bf0000803f0000803f0000803f0000803f9d38ad3ed8752a3f00000000000000000000803f0000803f0000803f0000803f0efeac3ee899293f00000000000000000000803f0000803f0000803f0000803fda61af3e6492293f00000000000000000000803f0000803f0000803f0000803fa166af3eaf762a3f00000000000000000000803f0000803f0000803f0000803f7ae0ac3e6e8c283f00000000000000000000803f0000803f0000803f0000803f685caf3ea581283f00000000000000000000803f0000803f0000803f0000803f84c5b13e5d84293f00000000000000000000803f0000803f0000803f0000803f2d94b13e34622a3f00000000000000000000803f0000803f0000803f0000803f52d8b13e0976283f00000000000000000000803f0000803f0000803f0000803f3bfcab3eb6ee2a3f00000000000000000000803f0000803f0000803f0000803f5273ab3ea4712a3f00000000000000000000803f0000803f0000803f0000803fb761ad3e74142b3f00000000000000000000803f0000803f0000803f0000803fc602ab3e939f293f00000000000000000000803f0000803f0000803f0000803f83d1aa3e4d95283f00000000000000000000803f0000803f0000803f0000803f9bc5aa3ef76e273f00000000000000000000803f0000803f0000803f0000803f72d7ac3ea465273f00000000000000000000803f0000803f0000803f0000803fe756af3e615a273f00000000000000000000803f0000803f0000803f0000803f5bd6b13e1f4f273f00000000000000000000803f0000803f0000803f0000803f30e8b33ecb45273f00000000000000000000803f0000803f0000803f0000803f44e7b33e5a6c283f00000000000000000000803f0000803f0000803f0000803fa8c0b33e2b78293f00000000000000000000803f0000803f0000803f0000803ff258b33e0a4e2a3f00000000000000000000803f0000803f0000803f0000803fed71b13e22022b3f00000000000000000000803f0000803f0000803f0000803f81d5b23ed7cf2a3f00000000000000000000803f0000803f0000803f0000803f4c6aaf3e69212b3f00000000000000000000803f0000803f0000803f0000803f3bdbac3e589f213f00000000000000000000803f0000803f0000803f0000803f34fcac3e6194203f00000000000000000000803f0000803f0000803f0000803f7c60af3e6686203f00000000000000000000803f0000803f0000803f0000803f8357af3ec093213f00000000000000000000803f0000803f0000803f0000803ff53aad3eb5b91f3f00000000000000000000803f0000803f0000803f0000803f9f69af3e64a51f3f00000000000000000000803f0000803f0000803f0000803f78c4b13ed57e203f00000000000000000000803f0000803f0000803f0000803fc3d3b13ef388213f00000000000000000000803f0000803f0000803f0000803f5297b13e0ea61f3f00000000000000000000803f0000803f0000803f0000803f10bfaa3eb6cc223f00000000000000000000803f0000803f0000803f0000803ff8cbaa3e07a9213f00000000000000000000803f0000803f0000803f0000803f1ad1ac3e62c3223f00000000000000000000803f0000803f0000803f0000803f8400ab3e85a0203f00000000000000000000803f0000803f0000803f0000803f0a75ab3eaecd1f3f00000000000000000000803f0000803f0000803f0000803fea00ac3edc4d1f3f00000000000000000000803f0000803f0000803f0000803fb967ad3e411c1f3f00000000000000000000803f0000803f0000803f0000803f3b71af3e56fd1e3f00000000000000000000803f0000803f0000803f0000803fb878b13eef091f3f00000000000000000000803f0000803f0000803f0000803f82dbb23ef92e1f3f00000000000000000000803f0000803f0000803f0000803f1e5cb33e12aa1f3f00000000000000000000803f0000803f0000803f0000803fdbbfb33e1c79203f00000000000000000000803f0000803f0000803f0000803ffce2b33e1180213f00000000000000000000803f0000803f0000803f0000803f84d0b13eddac223f00000000000000000000803f0000803f0000803f0000803f90e2b33e88a3223f00000000000000000000803f0000803f0000803f0000803fd050af3e20b8223f00000000000000000000803f0000803f0000803f0000803f83d2ac3ee93b263f00000000000000000000803f0000803f0000803f0000803f2bcfac3e5013253f00000000000000000000803f0000803f0000803f0000803fc74eaf3e0d08253f00000000000000000000803f0000803f0000803f0000803f0d52af3ea830263f00000000000000000000803f0000803f0000803f0000803f60ceac3e50eb233f00000000000000000000803f0000803f0000803f0000803f0b4eaf3e0de0233f00000000000000000000803f0000803f0000803f0000803f64ceb13ecafc243f00000000000000000000803f0000803f0000803f0000803f97d1b13e6525263f00000000000000000000803f0000803f0000803f0000803fb5cdb13ecad4233f00000000000000000000803f0000803f0000803f0000803f9bc5aa3ef76e273f00000000000000000000803f0000803f0000803f0000803f9bc0aa3e3d45263f00000000000000000000803f0000803f0000803f0000803f72d7ac3ea265273f00000000000000000000803f0000803f0000803f0000803f34bdaa3ea51c253f00000000000000000000803f0000803f0000803f0000803f5cbcaa3ea5f4233f00000000000000000000803f0000803f0000803f0000803f11bfaa3eb7cc223f00000000000000000000803f0000803f0000803f0000803f1ad1ac3e62c3223f00000000000000000000803f0000803f0000803f0000803fcf50af3e20b8223f00000000000000000000803f0000803f0000803f0000803f84d0b13eddac223f00000000000000000000803f0000803f0000803f0000803f90e2b33e89a3223f00000000000000000000803f0000803f0000803f0000803fb9dfb33e77cb233f00000000000000000000803f0000803f0000803f0000803f5ae0b33e78f3243f00000000000000000000803f0000803f0000803f0000803f7de3b33e111c263f00000000000000000000803f0000803f0000803f0000803f5ad6b13e1e4f273f00000000000000000000803f0000803f0000803f0000803f30e8b33eca45273f00000000000000000000803f0000803f0000803f0000803fe556af3e625a273f00000000000000000000803f0000803f0000803f0000803f4afcab3ec0ee2a3f00000000000000000000803f0000803f0000803f0000803fe268af3e53df2a3f00000000000000000000803f0000803f0000803f0000803f7862af3ee0b1293f00000000000000000000803f0000803f0000803f0000803fb5f5ab3e33c1293f00000000000000000000803f0000803f0000803f0000803f78d5b23edfcf2a3f00000000000000000000803f0000803f0000803f0000803f27cfb23e51a2293f00000000000000000000803f0000803f0000803f0000803f4a5caf3e1285283f00000000000000000000803f0000803f0000803f0000803f4defab3e2394283f00000000000000000000803f0000803f0000803f0000803f02c9b23e4175283f00000000000000000000803f0000803f0000803f0000803f7996a83eeb2b2c3f00000000000000000000803f0000803f0000803f0000803ff002ac3e7b1c2c3f00000000000000000000803f0000803f0000803f0000803faf8fa83e28fe2a3f00000000000000000000803f0000803f0000803f0000803f676faf3e0c0d2c3f00000000000000000000803f0000803f0000803f0000803fdddbb23e9bfd2b3f00000000000000000000803f0000803f0000803f0000803f5348b63e2bee2b3f00000000000000000000803f0000803f0000803f0000803f0e42b63e67c02a3f00000000000000000000803f0000803f0000803f0000803fc93bb63ea192293f00000000000000000000803f0000803f0000803f0000803f8435b63edc64283f00000000000000000000803f0000803f0000803f0000803f3c2fb63e1637273f00000000000000000000803f0000803f0000803f0000803f5ec3b23e8e49273f00000000000000000000803f0000803f0000803f0000803f9f56af3ea559273f00000000000000000000803f0000803f0000803f0000803f69e9ab3e7068273f00000000000000000000803f0000803f0000803f0000803f1982a83e9fa2283f00000000000000000000803f0000803f0000803f0000803f4e7ba83eda74273f00000000000000000000803f0000803f0000803f0000803fe588a83e64d0293f00000000000000000000803f0000803f0000803f0000803fe4e7ab3e8b9f213f00000000000000000000803f0000803f0000803f0000803f4456af3eff8f213f00000000000000000000803f0000803f0000803f0000803f6f61af3e4967203f00000000000000000000803f0000803f0000803f0000803fcef3ab3ec276203f00000000000000000000803f0000803f0000803f0000803f9ec2b23ea780213f00000000000000000000803f0000803f0000803f0000803f72ceb23ee057203f00000000000000000000803f0000803f0000803f0000803f566eaf3e683e1f3f00000000000000000000803f0000803f0000803f0000803f0401ac3ed94d1f3f00000000000000000000803f0000803f0000803f0000803f95dbb23ef72e1f3f00000000000000000000803f0000803f0000803f0000803f146aa83e38d8223f00000000000000000000803f0000803f0000803f0000803fb9dfab3ef2c7223f00000000000000000000803f0000803f0000803f0000803ff077a83e40af213f00000000000000000000803f0000803f0000803f0000803fd44eaf3e53b8223f00000000000000000000803f0000803f0000803f0000803f75bab23e10a9223f00000000000000000000803f0000803f0000803f0000803fb81fb63e729a223f00000000000000000000803f0000803f0000803f0000803f692db63e7a71213f00000000000000000000803f0000803f0000803f0000803f173bb63e8148203f00000000000000000000803f0000803f0000803f0000803fc648b63e881f1f3f00000000000000000000803f0000803f0000803f0000803f7556b63e8ff61d3f00000000000000000000803f0000803f0000803f0000803f38e9b23e00061e3f00000000000000000000803f0000803f0000803f0000803ffb7baf3e71151e3f00000000000000000000803f0000803f0000803f0000803fbe0eac3ee2241e3f00000000000000000000803f0000803f0000803f0000803fa693a83e4d5d1f3f00000000000000000000803f0000803f0000803f0000803f81a1a83e53341e3f00000000000000000000803f0000803f0000803f0000803fcb85a83e4786203f00000000000000000000803f0000803f0000803f0000803f87e4ab3e333f263f00000000000000000000803f0000803f0000803f0000803fcc51af3e2230263f00000000000000000000803f0000803f0000803f0000803f374eaf3eeb07253f00000000000000000000803f0000803f0000803f0000803fabe0ab3e4617253f00000000000000000000803f0000803f0000803f0000803fb6beb23e5120263f00000000000000000000803f0000803f0000803f0000803f10bbb23e65f8243f00000000000000000000803f0000803f0000803f0000803f9c4caf3e2ce0233f00000000000000000000803f0000803f0000803f0000803f4adeab3eb5ef233f00000000000000000000803f0000803f0000803f0000803fe3b8b23ed2d0233f00000000000000000000803f0000803f0000803f0000803f0177a83eb34d263f00000000000000000000803f0000803f0000803f0000803f5c2bb63eee0f263f00000000000000000000803f0000803f0000803f0000803f7b27b63ec5e8243f00000000000000000000803f0000803f0000803f0000803f9b23b63e9dc1233f00000000000000000000803f0000803f0000803f0000803f636ea83e61ff233f00000000000000000000803f0000803f0000803f0000803fb272a83e8a26253f00000000000000000000803f0000803f0000803f0000803f0b3aad3eae772b3f00000000000000000000803f0000803f0000803f0000803fa16caf3e548d2b3f00000000000000000000803f0000803f0000803f0000803ffd6daf3ed9cb2b3f00000000000000000000803f0000803f0000803f0000803f38e8ac3e21b72b3f00000000000000000000803f0000803f0000803f0000803fdc9db13ee2632b3f00000000000000000000803f0000803f0000803f0000803f5df2b13e69a02b3f00000000000000000000803f0000803f0000803f0000803fd16eaf3e08f22b3f00000000000000000000803f0000803f0000803f0000803ff383ac3ed4e82b3f00000000000000000000803f0000803f0000803f0000803fb558b23e8bce2b3f00000000000000000000803f0000803f0000803f0000803f1571ab3e73212b3f00000000000000000000803f0000803f0000803f0000803f4d6aaf3e68212b3f00000000000000000000803f0000803f0000803f0000803fec71b13e23022b3f00000000000000000000803f0000803f0000803f0000803fbc62b33ea3fd2a3f00000000000000000000803f0000803f0000803f0000803f76fab33ed62e2b3f00000000000000000000803f0000803f0000803f0000803f4da7b43ee6662b3f00000000000000000000803f0000803f0000803f0000803f5248b63e2aee2b3f00000000000000000000803f0000803f0000803f0000803f5231aa3e11962b3f00000000000000000000803f0000803f0000803f0000803f7896a83eea2b2c3f00000000000000000000803f0000803f0000803f0000803f9bdbaa3ef5572b3f00000000000000000000803f0000803f0000803f0000803fe478b43ee6572a3f00000000000000000000803f0000803f0000803f0000803f7806b53e9e76293f00000000000000000000803f0000803f0000803f0000803f3ab8b53e307d293f00000000000000000000803f0000803f0000803f0000803f172db53e97722a3f00000000000000000000803f0000803f0000803f0000803fb137b53eea66283f00000000000000000000803f0000803f0000803f0000803faee5b53ed864283f00000000000000000000803f0000803f0000803f0000803fd30fb63e3587293f00000000000000000000803f0000803f0000803f0000803f14b6b53e86942a3f00000000000000000000803f0000803f0000803f0000803f5d28b63e8864283f00000000000000000000803f0000803f0000803f0000803f2b3ab53eca3f273f00000000000000000000803f0000803f0000803f0000803f9ee7b53e6a3c273f00000000000000000000803f0000803f0000803f0000803f3727b63e533a273f00000000000000000000803f0000803f0000803f0000803f1381a93eb79b283f00000000000000000000803f0000803f0000803f0000803f20bda93e7fa9293f00000000000000000000803f0000803f0000803f0000803fbd0ba93e53b6293f00000000000000000000803f0000803f0000803f0000803ff8d2a83ec89f283f00000000000000000000803f0000803f0000803f0000803f0654aa3ea2852a3f00000000000000000000803f0000803f0000803f0000803f1aa1a93ea5a62a3f00000000000000000000803f0000803f0000803f0000803f80b4a83e6cc3293f00000000000000000000803f0000803f0000803f0000803fe78fa83ed0a1283f00000000000000000000803f0000803f0000803f0000803fac19a93e62cd2a3f00000000000000000000803f0000803f0000803f0000803f9bc5aa3ef76e273f00000000000000000000803f0000803f0000803f0000803f82d1aa3e4f95283f00000000000000000000803f0000803f0000803f0000803f9873a93ee074273f00000000000000000000803f0000803f0000803f0000803fc602ab3e939f293f00000000000000000000803f0000803f0000803f0000803f5273ab3ea5712a3f00000000000000000000803f0000803f0000803f0000803faf8fa83e27fe2a3f00000000000000000000803f0000803f0000803f0000803fe488a83e63d0293f00000000000000000000803f0000803f0000803f0000803f1a82a83e9fa2283f00000000000000000000803f0000803f0000803f0000803f9a85a83ec577273f00000000000000000000803f0000803f0000803f0000803f4e7ba83eda74273f00000000000000000000803f0000803f0000803f0000803fe8c5a83e9c77273f00000000000000000000803f0000803f0000803f0000803f8535b53e1316263f00000000000000000000803f0000803f0000803f0000803f6832b53e81ed243f00000000000000000000803f0000803f0000803f0000803fc4dfb53e64ea243f00000000000000000000803f0000803f0000803f0000803fffe2b53ecc12263f00000000000000000000803f0000803f0000803f0000803fbf31b53e84c5233f00000000000000000000803f0000803f0000803f0000803fc1deb53e84c2233f00000000000000000000803f0000803f0000803f0000803f221fb63e1fe9243f00000000000000000000803f0000803f0000803f0000803fac22b63e1111263f00000000000000000000803f0000803f0000803f0000803f1a1db63e88c1233f00000000000000000000803f0000803f0000803f0000803f80e3b33e0f1c263f00000000000000000000803f0000803f0000803f0000803f5be0b33e76f3243f00000000000000000000803f0000803f0000803f0000803fbbdfb33e76cb233f00000000000000000000803f0000803f0000803f0000803f9134b53e999d223f00000000000000000000803f0000803f0000803f0000803f58e1b53ea29a223f00000000000000000000803f0000803f0000803f0000803fc21eb63ec499223f00000000000000000000803f0000803f0000803f0000803fe055aa3e0fc41f3f00000000000000000000803f0000803f0000803f0000803fbbbaa93e24a2203f00000000000000000000803f0000803f0000803f0000803f4409a93eaa9b203f00000000000000000000803f0000803f0000803f0000803f81a3a93ed5a91f3f00000000000000000000803f0000803f0000803f0000803f4a7ba93e73ae213f00000000000000000000803f0000803f0000803f0000803f92cca83e60b0213f00000000000000000000803f0000803f0000803f0000803fc6b1a83eb091203f00000000000000000000803f0000803f0000803f0000803fc01ca93e76881f3f00000000000000000000803f0000803f0000803f0000803f0e88a83e46b0213f00000000000000000000803f0000803f0000803f0000803f0b75ab3eadcd1f3f00000000000000000000803f0000803f0000803f0000803fce76ab3ed2201f3f00000000000000000000803f0000803f0000803f0000803f8500ab3e87a0203f00000000000000000000803f0000803f0000803f0000803ff9cbaa3e07a9213f00000000000000000000803f0000803f0000803f0000803f0fbfaa3eb7cc223f00000000000000000000803f0000803f0000803f0000803fcf6ca93eaed2223f00000000000000000000803f0000803f0000803f0000803f4abea83ed3d5223f00000000000000000000803f0000803f0000803f0000803faa7ba83e38d7223f00000000000000000000803f0000803f0000803f0000803f146aa83e38d8223f00000000000000000000803f0000803f0000803f0000803ff077a83e3faf213f00000000000000000000803f0000803f0000803f0000803fcb85a83e4686203f00000000000000000000803f0000803f0000803f0000803fa693a83e4d5d1f3f00000000000000000000803f0000803f0000803f0000803f6239aa3e52b91e3f00000000000000000000803f0000803f0000803f0000803f80a1a83e52341e3f00000000000000000000803f0000803f0000803f0000803f6ee2aa3e72f01e3f00000000000000000000803f0000803f0000803f0000803f11a7b13e46a81e3f00000000000000000000803f0000803f0000803f0000803f2876af3e20931e3f00000000000000000000803f0000803f0000803f0000803f0279af3e99551e3f00000000000000000000803f0000803f0000803f0000803f23fdb13ecd691e3f00000000000000000000803f0000803f0000803f0000803f5d42ad3e11bc1e3f00000000000000000000803f0000803f0000803f0000803ff2f1ac3e87801e3f00000000000000000000803f0000803f0000803f0000803fc07aaf3e04301e3f00000000000000000000803f0000803f0000803f0000803fbe64b23edd381e3f00000000000000000000803f0000803f0000803f0000803fb88eac3e28531e3f00000000000000000000803f0000803f0000803f0000803f076ab33e01fd1e3f00000000000000000000803f0000803f0000803f0000803f3a71af3e57fd1e3f00000000000000000000803f0000803f0000803f0000803f94b1b43e258a1e3f00000000000000000000803f0000803f0000803f0000803f7456b63e8ef61d3f00000000000000000000803f0000803f0000803f0000803f2203b43e52c71e3f00000000000000000000803f0000803f0000803f0000803f8933b53ea379213f00000000000000000000803f0000803f0000803f0000803ff705b53e406f203f00000000000000000000803f0000803f0000803f0000803fe3b7b53e8662203f00000000000000000000803f0000803f0000803f0000803f1fe1b53e6e75213f00000000000000000000803f0000803f0000803f0000803fa37cb43e51961f3f00000000000000000000803f0000803f0000803f0000803faf31b53ec4751f3f00000000000000000000803f0000803f0000803f0000803f660fb63e7655203f00000000000000000000803f0000803f0000803f0000803f7c22b63ef972213f00000000000000000000803f0000803f0000803f0000803f9dbbb53e964f1f3f00000000000000000000803f0000803f0000803f0000803f286aa93e99fa233f00000000000000000000803f0000803f0000803f0000803f166ba93e9622253f00000000000000000000803f0000803f0000803f0000803f3abda83e9625253f00000000000000000000803f0000803f0000803f0000803fe6bba83eb6fd233f00000000000000000000803f0000803f0000803f0000803f8b6ea93e294b263f00000000000000000000803f0000803f0000803f0000803fd9c0a83efe4d263f00000000000000000000803f0000803f0000803f0000803fa87ca83e9026253f00000000000000000000803f0000803f0000803f0000803f407aa83efbfe233f00000000000000000000803f0000803f0000803f0000803f9980a83e844e263f00000000000000000000803f0000803f0000803f0000803f5dbcaa3ea5f4233f00000000000000000000803f0000803f0000803f0000803f34bdaa3ea51c253f00000000000000000000803f0000803f0000803f0000803f9dc0aa3e3c45263f00000000000000000000803f0000803f0000803f0000803f0177a83eb24d263f00000000000000000000803f0000803f0000803f0000803fb272a83e8a26253f00000000000000000000803f0000803f0000803f0000803f646ea83e61ff233f00000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f00000000000000000000000005000000000000000000803f0000000000000000000000000500000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: -0.07563984, y: 0.3198533, z: 0.046718754}
+    m_Extent: {x: 0.011654921, y: 0.024455264, z: 0.0008594934}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0

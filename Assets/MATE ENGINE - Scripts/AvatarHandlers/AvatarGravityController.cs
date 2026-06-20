@@ -4,7 +4,9 @@ using System.Runtime.InteropServices;
 using UnityEngine;
 using VRM;
 using UniVRM10;
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
 using System.Diagnostics;
+#endif
 
 public class AvatarGravityController : MonoBehaviour
 {
@@ -26,69 +28,50 @@ public class AvatarGravityController : MonoBehaviour
 
     void Start()
     {
-        previousWindowPos = GetWindowPosition();
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         unityHWND = Process.GetCurrentProcess().MainWindowHandle;
-
-        // VRM0 spring bones
+        previousWindowPos = GetWindowPosition();
+#endif
         springBones.AddRange(GetComponentsInChildren<VRMSpringBone>(true));
-
-        // VRM1 spring joints
         springBoneJoints.AddRange(GetComponentsInChildren<VRM10SpringBoneJoint>(true));
-
-        // VRM1 runtime handler
         vrm10Instance = GetComponentInParent<Vrm10Instance>();
     }
 
     void Update()
     {
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         Vector2Int currentWindowPos = GetWindowPosition();
         Vector2Int delta = currentWindowPos - previousWindowPos;
+        currentForce = delta != Vector2Int.zero
+            ? new Vector3(-delta.x, delta.y, 0).normalized * impactMultiplier
+            : Vector3.zero;
+        previousWindowPos = currentWindowPos;
+#else
+        currentForce = Vector3.zero;
+#endif
 
-        if (delta != Vector2Int.zero)
-        {
-            Vector3 impact = new Vector3(-delta.x, delta.y, 0).normalized * impactMultiplier;
-            currentForce = impact;
-        }
-        else
-        {
-            currentForce = Vector3.zero;
-        }
-
-        // VRM0: set external force
         foreach (var spring in springBones)
-        {
-            if (spring != null)
-                spring.ExternalForce = currentForce;
-        }
+            if (spring != null) spring.ExternalForce = currentForce;
 
-        // VRM1: apply gravity dir/power and notify runtime
         foreach (var joint in springBoneJoints)
         {
             if (joint == null) continue;
-
             joint.m_gravityDir = currentForce.normalized;
             joint.m_gravityPower = currentForce.magnitude;
-
             if (vrm10Instance != null && vrm10Instance.Runtime != null)
-            {
                 vrm10Instance.Runtime.SpringBone.SetJointLevel(joint.transform, joint.Blittable);
-            }
         }
-
-        previousWindowPos = currentWindowPos;
     }
 
     void OnDrawGizmos()
     {
         if (!showDebugForce) return;
-
         Gizmos.color = debugColor;
         Gizmos.DrawLine(transform.position, transform.position + currentForce);
         Gizmos.DrawSphere(transform.position + currentForce, 0.02f);
     }
 
-    #region Windows API
-
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
     private Vector2Int GetWindowPosition()
     {
         GetWindowRect(unityHWND, out RECT rect);
@@ -99,10 +82,6 @@ public class AvatarGravityController : MonoBehaviour
     private static extern bool GetWindowRect(IntPtr hWnd, out RECT lpRect);
 
     [StructLayout(LayoutKind.Sequential)]
-    private struct RECT
-    {
-        public int left, top, right, bottom;
-    }
-
-    #endregion
+    private struct RECT { public int left, top, right, bottom; }
+#endif
 }

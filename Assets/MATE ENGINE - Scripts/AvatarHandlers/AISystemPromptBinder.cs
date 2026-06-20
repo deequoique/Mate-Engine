@@ -16,7 +16,7 @@ public class AISystemPromptBinder : MonoBehaviour
     void Reset()
     {
         if (!input) input = GetComponent<InputField>();
-        if (!target) target = FindObjectOfType<LLMUnity.LLMCharacter>();
+        if (!target) target = UnityEngine.Object.FindFirstObjectByType<LLMUnity.LLMCharacter>();
     }
 
     void Awake()

@@ -133,7 +133,7 @@ public class PetVoiceReactionHandler : MonoBehaviour
                 if (!string.IsNullOrEmpty(region.stateWhitelist[s]))
                     region.whitelistHashes.Add(Animator.StringToHash(region.stateWhitelist[s]));
 
-            region.bone = avatarAnimator.GetBoneTransform(region.targetBone);
+            region.bone = (avatarAnimator.avatar != null && avatarAnimator.isHuman) ? avatarAnimator.GetBoneTransform(region.targetBone) : null;
             region.hoverLayerIndex = GetLayerIndexByName(region.hoverAnimationLayer);
             region.faceLayerIndex = GetLayerIndexByName(region.faceAnimationLayer);
             region.hasHoverBool = !string.IsNullOrEmpty(region.hoverAnimationParameter) && boolParams.Contains(Animator.StringToHash(region.hoverAnimationParameter));
@@ -404,7 +404,7 @@ public class PetVoiceReactionHandler : MonoBehaviour
         }
     }
 
-#if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
     [StructLayout(LayoutKind.Sequential)]
     struct POINT { public int X; public int Y; }
     [DllImport("user32.dll")] static extern bool GetCursorPos(out POINT lpPoint);
@@ -417,7 +417,7 @@ public class PetVoiceReactionHandler : MonoBehaviour
 
     void ResolveWindowHandle()
     {
-#if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         if (_hwndCached) return;
         _unityHwnd = GetActiveWindow();
         if (_unityHwnd == System.IntPtr.Zero)
@@ -428,7 +428,7 @@ public class PetVoiceReactionHandler : MonoBehaviour
 
     bool IsOccludedByOS()
     {
-#if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         ResolveWindowHandle();
         if (_unityHwnd == System.IntPtr.Zero) return false;
         POINT p;

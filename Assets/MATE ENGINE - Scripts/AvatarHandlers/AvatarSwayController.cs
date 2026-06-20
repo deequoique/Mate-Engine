@@ -266,6 +266,7 @@ public class AvatarSwayController : MonoBehaviour
             cachedForBones = null;
         }
         if (!anim) return;
+        if (anim.avatar == null || !anim.isHuman) return;
         if (cachedForBones != anim || !hips)
         {
             hips = anim.GetBoneTransform(HumanBodyBones.Hips);

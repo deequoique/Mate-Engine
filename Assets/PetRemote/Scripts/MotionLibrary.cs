@@ -71,9 +71,15 @@ namespace PetRemote
         public bool PlayMotion(string motionName)
         {
             EnsureDanceHandler();
-            if (danceHandler == null || string.IsNullOrWhiteSpace(motionName)) return false;
+            if (danceHandler == null)
+            {
+                Debug.LogWarning("[PetRemote] AvatarDanceHandler not found — load a VRM avatar first");
+                return false;
+            }
+            if (string.IsNullOrWhiteSpace(motionName)) return false;
 
             if (danceHandler.TryPlayByName(motionName)) return true;
+            Debug.Log($"[PetRemote] Motion '{motionName}' not found by name, falling back to first");
             return danceHandler.TryPlayFirst();
         }
 

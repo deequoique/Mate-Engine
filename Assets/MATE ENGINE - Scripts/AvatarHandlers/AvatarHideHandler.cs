@@ -68,7 +68,7 @@ public class AvatarHideHandler : MonoBehaviour
             rightHand = animator.GetBoneTransform(HumanBodyBones.RightHand);
         }
         cam = Camera.main;
-        if (cam == null) cam = FindObjectOfType<Camera>();
+        if (cam == null) cam = UnityEngine.Object.FindFirstObjectByType<Camera>();
         unsnapCooldownUntil = -1f;
         dragBaseW = 0;
         dragBaseH = 0;

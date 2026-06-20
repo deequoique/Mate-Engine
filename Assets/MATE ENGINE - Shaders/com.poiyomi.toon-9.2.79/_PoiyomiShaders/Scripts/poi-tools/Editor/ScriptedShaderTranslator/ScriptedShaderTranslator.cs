@@ -176,7 +176,7 @@ namespace Poi.Tools.ShaderTranslator
             if(!context.ThryShaderEditor.PropertyDictionary.TryGetValue(propertyName, out var thryProperty))
                 return;
 
-            var propType = thryProperty.MaterialProperty.type;
+            var propType = (UnityEngine.Rendering.ShaderPropertyType)(int)thryProperty.MaterialProperty.propertyType;
             switch(propType)
             {
                 case UnityEngine.Rendering.ShaderPropertyType.Color:

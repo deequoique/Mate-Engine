@@ -1,10 +1,12 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Linq;
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
 using NAudio.CoreAudioApi;
+using System.Diagnostics;
+#endif
 
 public class AllowedAppsManager : MonoBehaviour
 {
@@ -13,16 +15,20 @@ public class AllowedAppsManager : MonoBehaviour
     public Transform allowedAppsListContent;
     public GameObject allowedAppItemPrefab;
 
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
     private MMDeviceEnumerator enumerator;
     private MMDevice defaultDevice;
+#endif
 
     private List<string> currentRunningAppNames = new List<string>();
     private List<string> allowedApps => SaveLoadHandler.Instance.data.allowedApps;
 
     private void Start()
     {
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         enumerator = new MMDeviceEnumerator();
         UpdateDefaultDevice();
+#endif
 
         addToAllowedListButton.onClick.AddListener(() =>
         {
@@ -33,27 +39,28 @@ public class AllowedAppsManager : MonoBehaviour
             {
                 allowedApps.Add(selectedApp);
                 UpdateAllowedListUI();
-                RefreshRunningAppsDropdown(); // ← this is the key fix
+                RefreshRunningAppsDropdown();
                 SaveLoadHandler.Instance.SaveToDisk();
                 SaveLoadHandler.SyncAllowedAppsToAllAvatars();
             }
-
         });
 
         RefreshRunningAppsDropdown();
         UpdateAllowedListUI();
-        SaveLoadHandler.SyncAllowedAppsToAllAvatars(); // Initial sync on load
+        SaveLoadHandler.SyncAllowedAppsToAllAvatars();
     }
 
     private void UpdateDefaultDevice()
     {
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         defaultDevice?.Dispose();
         defaultDevice = enumerator.GetDefaultAudioEndpoint(DataFlow.Render, Role.Multimedia);
+#endif
     }
 
     private void RefreshRunningAppsDropdown()
     {
-        UpdateDefaultDevice(); // Ensure defaultDevice is fresh
+        UpdateDefaultDevice();
 
         currentRunningAppNames = GetRunningAudioAppNames();
 
@@ -67,7 +74,6 @@ public class AllowedAppsManager : MonoBehaviour
             filteredAppNames.Select(app => new TMP_Dropdown.OptionData(app)).ToList()
         );
 
-        // Reset dropdown index if empty
         if (filteredAppNames.Count == 0)
             runningAppsDropdown.value = 0;
     }
@@ -107,6 +113,7 @@ public class AllowedAppsManager : MonoBehaviour
     private List<string> GetRunningAudioAppNames()
     {
         var appNames = new HashSet<string>();
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         try
         {
             var sessions = defaultDevice.AudioSessionManager.Sessions;
@@ -115,7 +122,6 @@ public class AllowedAppsManager : MonoBehaviour
                 var session = sessions[i];
                 int processId = (int)session.GetProcessID;
                 if (processId == 0) continue;
-
                 try
                 {
                     var process = Process.GetProcessById(processId);
@@ -126,14 +132,16 @@ public class AllowedAppsManager : MonoBehaviour
             }
         }
         catch { }
-
+#endif
         return appNames.OrderBy(n => n).ToList();
     }
 
     private void OnDestroy()
     {
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         enumerator?.Dispose();
         defaultDevice?.Dispose();
+#endif
     }
 
     public void RefreshAppListOnMenuOpen()

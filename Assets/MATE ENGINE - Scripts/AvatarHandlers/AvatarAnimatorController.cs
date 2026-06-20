@@ -1,8 +1,10 @@
-﻿using UnityEngine;
-using NAudio.CoreAudioApi;
+using UnityEngine;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Collections;
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
+using NAudio.CoreAudioApi;
+using System.Diagnostics;
+#endif
 
 public class AvatarAnimatorController : MonoBehaviour
 {
@@ -15,10 +17,10 @@ public class AvatarAnimatorController : MonoBehaviour
     public int DANCE_CLIP_COUNT = 5;
 
     [Header("Dancing")]
-    public bool enableDancing = true;           
+    public bool enableDancing = true;
     public bool enableDanceSwitch = true;
     public float DANCE_SWITCH_TIME = 15f;
-    public float DANCE_TRANSITION_TIME = 2f;       
+    public float DANCE_TRANSITION_TIME = 2f;
 
     public bool BlockDraggingOverride = false;
 
@@ -28,8 +30,10 @@ public class AvatarAnimatorController : MonoBehaviour
     private static readonly int isDancingParam = Animator.StringToHash("isDancing");
     private static readonly int idleIndexParam = Animator.StringToHash("IdleIndex");
 
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
     private MMDevice defaultDevice;
     private MMDeviceEnumerator enumerator;
+#endif
     private Coroutine soundCheckCoroutine, idleTransitionCoroutine, danceTransitionCoroutine;
     private float lastSoundCheckTime, idleTimer, danceTimer;
     private int idleState, danceState;
@@ -42,18 +46,19 @@ public class AvatarAnimatorController : MonoBehaviour
     private static readonly int isMaleParam = Animator.StringToHash("isMale");
     private static readonly int isFemaleParam = Animator.StringToHash("isFemale");
 
-
     void OnEnable()
     {
         animator ??= GetComponent<Animator>();
         Application.runInBackground = true;
+
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         enumerator = new MMDeviceEnumerator();
         defaultDevice = enumerator.GetDefaultAudioEndpoint(DataFlow.Render, Role.Multimedia);
+        soundCheckCoroutine = StartCoroutine(CheckSoundContinuously());
+#endif
 
         animator.SetFloat(isFemaleParam, enableHusbandoMode ? 0f : 1f);
         animator.SetFloat(isMaleParam, enableHusbandoMode ? 1f : 0f);
-
-        soundCheckCoroutine = StartCoroutine(CheckSoundContinuously());
     }
 
     void OnDisable() => CleanupAudioResources();
@@ -73,6 +78,7 @@ public class AvatarAnimatorController : MonoBehaviour
             if (isDancing) SetDancing(false);
             return;
         }
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         if (defaultDevice == null) return;
         if (!isDragging)
         {
@@ -80,6 +86,7 @@ public class AvatarAnimatorController : MonoBehaviour
             if (valid && !isDancing) StartDancing();
             else if (!valid && isDancing) SetDancing(false);
         }
+#endif
     }
 
     void StartDancing()
@@ -90,6 +97,7 @@ public class AvatarAnimatorController : MonoBehaviour
         animator.SetBool(isDancingParam, true);
         animator.SetFloat(danceIndexParam, danceState);
     }
+
     void SetDancing(bool value)
     {
         isDancing = value;
@@ -103,6 +111,7 @@ public class AvatarAnimatorController : MonoBehaviour
 
     bool IsValidAppPlaying()
     {
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         if (Time.time - lastSoundCheckTime < 2f) return isDancing;
         lastSoundCheckTime = Time.time;
         try
@@ -129,6 +138,7 @@ public class AvatarAnimatorController : MonoBehaviour
             }
         }
         catch { defaultDevice?.Dispose(); defaultDevice = null; }
+#endif
         return false;
     }
 
@@ -190,6 +200,7 @@ public class AvatarAnimatorController : MonoBehaviour
             }
         }
     }
+
     void SetDragging(bool value)
     {
         isDragging = value;
@@ -237,7 +248,9 @@ public class AvatarAnimatorController : MonoBehaviour
         if (soundCheckCoroutine != null) { StopCoroutine(soundCheckCoroutine); soundCheckCoroutine = null; }
         if (idleTransitionCoroutine != null) { StopCoroutine(idleTransitionCoroutine); idleTransitionCoroutine = null; }
         if (danceTransitionCoroutine != null) { StopCoroutine(danceTransitionCoroutine); danceTransitionCoroutine = null; }
+#if UNITY_EDITOR_WIN || (UNITY_STANDALONE_WIN && !UNITY_EDITOR)
         defaultDevice?.Dispose(); defaultDevice = null;
         enumerator?.Dispose(); enumerator = null;
+#endif
     }
 }

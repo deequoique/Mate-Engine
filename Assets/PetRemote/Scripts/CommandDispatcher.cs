@@ -35,13 +35,22 @@ namespace PetRemote
         {
             if (command == null || string.IsNullOrWhiteSpace(command.type)) return;
 
+            Debug.Log($"[PetRemote] Command received: type={command.type} name={command.name}");
+
             switch (command.type)
             {
                 case "expression":
                     ApplyExpression(command.name, command.strength ?? 1f, command.holdMs ?? 800);
                     break;
                 case "animation":
-                    if (motionLibrary != null) motionLibrary.PlayMotion(command.name);
+                case "motion":
+                    if (motionLibrary == null)
+                    {
+                        Debug.LogWarning("[PetRemote] motionLibrary is null, cannot play motion");
+                        break;
+                    }
+                    bool played = motionLibrary.PlayMotion(command.name);
+                    Debug.Log($"[PetRemote] PlayMotion({command.name}) => {played}");
                     break;
                 case "say_audio":
                     if (voicePlayer != null && !string.IsNullOrWhiteSpace(command.url)) voicePlayer.PlayUrl(command.url);

@@ -763,8 +763,8 @@ public class lilToonSetting : ScriptableObject
                 bool enterChildren = true;
                 while(prop.Next(enterChildren))
                 {
-                    enterChildren = prop.type != SerializedPropertyType.String;
-                    if(prop.type == SerializedPropertyType.ObjectReference)
+                    enterChildren = prop.propertyType != SerializedPropertyType.String;
+                    if(prop.propertyType == SerializedPropertyType.ObjectReference)
                         Add(prop.objectReferenceValue);
                 }
             }

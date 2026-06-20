@@ -169,6 +169,8 @@ public class AvatarWindowHandler : MonoBehaviour
 #if !UNITY_STANDALONE_WIN
         return;
 #endif
+        if (Application.platform != RuntimePlatform.WindowsPlayer && Application.platform != RuntimePlatform.WindowsEditor)
+            return;
         if (snappedHWND != IntPtr.Zero)
         {
             if ((transform.lossyScale - _prevLossyScale).sqrMagnitude > 1e-8f) { _snapSmoothingActive = false; _snapVelX = _snapVelY = 0f; }
@@ -872,7 +874,9 @@ public class AvatarWindowHandler : MonoBehaviour
         if (xMax <= xMin || yMax <= yMin) return new Rect(0, 0, 0, 0);
         return new Rect(xMin, yMin, xMax - xMin, yMax - yMin);
     }
+#if UNITY_STANDALONE_WIN
     Vector2 GetUnityWindowPosition() { GetWindowRect(unityHWND, out RECT r); return new Vector2(r.Left, r.Top); }
+#endif
     public bool RelocateToCorner(string cornerName, int margin = 24)
     {
 #if !UNITY_STANDALONE_WIN
@@ -919,6 +923,7 @@ public class AvatarWindowHandler : MonoBehaviour
         return moved;
 #endif
     }
+#if UNITY_STANDALONE_WIN
     bool GetUnityClientRect(out RECT r)
     {
         r = new RECT();
@@ -928,7 +933,11 @@ public class AvatarWindowHandler : MonoBehaviour
         r.Left = p.X; r.Top = p.Y; r.Right = p.X + client.Right; r.Bottom = p.Y + client.Bottom;
         return true;
     }
-    void SetTopMost(bool en) => SetWindowPos(unityHWND, en ? HWND_TOPMOST : HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);
+    void SetTopMost(bool en)
+    {
+        if (Application.platform != RuntimePlatform.WindowsPlayer && Application.platform != RuntimePlatform.WindowsEditor) return;
+        SetWindowPos(unityHWND, en ? HWND_TOPMOST : HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);
+    }
 
     bool IsWindowMaximized(IntPtr hwnd)
     {
@@ -945,6 +954,9 @@ public class AvatarWindowHandler : MonoBehaviour
         int tolerance = 2;
         return Mathf.Abs(width - screenWidth) <= tolerance && Mathf.Abs(height - screenHeight) <= tolerance;
     }
+#else
+    void SetTopMost(bool en) { }
+#endif
     public void ForceExitWindowSitting() { ClearSnapAndHide(); }
 
     void OnDrawGizmos()
@@ -1028,9 +1040,6 @@ public class AvatarWindowHandler : MonoBehaviour
     [DllImport("user32.dll")] static extern bool GetClientRect(IntPtr hWnd, out RECT lpRect);
     [DllImport("user32.dll")] static extern bool ClientToScreen(IntPtr hWnd, ref POINT lpPoint);
     delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
-    public struct RECT { public int Left, Top, Right, Bottom; }
-    public struct POINT { public int X, Y; }
-    struct WindowEntry { public IntPtr hwnd; public RECT rect; public bool isTaskbar; }
     static readonly IntPtr HWND_TOPMOST = new IntPtr(-1);
     static readonly IntPtr HWND_NOTOPMOST = new IntPtr(-2);
     const uint GA_ROOT = 2;
@@ -1038,4 +1047,8 @@ public class AvatarWindowHandler : MonoBehaviour
     const uint SWP_NOSIZE = 0x0001;
     const uint SWP_NOACTIVATE = 0x0010;
 #endif
+
+    public struct RECT { public int Left, Top, Right, Bottom; }
+    public struct POINT { public int X, Y; }
+    struct WindowEntry { public IntPtr hwnd; public RECT rect; public bool isTaskbar; }
 }

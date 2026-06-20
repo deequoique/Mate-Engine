@@ -45,7 +45,7 @@ public class SystemTray : MonoBehaviour
                 context.Add((action.label, () => ButtonAction(action)));
             }
         }
-        var app = FindObjectOfType<RemoveTaskbarApp>();
+        var app = UnityEngine.Object.FindFirstObjectByType<RemoveTaskbarApp>();
         bool hidden = app != null && app.IsHidden;
         string toggleLabel = hidden ? "✖ Show App in Taskbar" : "✔ Hide App from Taskbar";
         context.Add((toggleLabel, () =>

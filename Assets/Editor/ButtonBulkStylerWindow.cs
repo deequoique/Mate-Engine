@@ -50,7 +50,7 @@ public class ToggleBulkStylerWindow : EditorWindow
 
     void ApplyToAllToggles()
     {
-        var toggles = FindObjectsOfType<Toggle>(true);
+        var toggles = UnityEngine.Object.FindObjectsByType<Toggle>(FindObjectsSortMode.None);
         int count = 0;
         foreach (var t in toggles)
         {

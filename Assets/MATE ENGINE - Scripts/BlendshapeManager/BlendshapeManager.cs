@@ -83,7 +83,7 @@ public class BlendshapeManager : MonoBehaviour
 
         var smrs = (onlyUnderActiveAvatar && root != null)
             ? root.GetComponentsInChildren<SkinnedMeshRenderer>(true)
-            : FindObjectsOfType<SkinnedMeshRenderer>(true);
+            : UnityEngine.Object.FindObjectsByType<SkinnedMeshRenderer>(FindObjectsSortMode.None);
 
         var newRefs = new List<BlendRef>();
 
@@ -323,7 +323,7 @@ public class BlendshapeManager : MonoBehaviour
             return root;
         }
 
-        var allSmrs = FindObjectsOfType<SkinnedMeshRenderer>(true)
+        var allSmrs = UnityEngine.Object.FindObjectsByType<SkinnedMeshRenderer>(FindObjectsSortMode.None)
                       .Where(s => s != null && s.gameObject.activeInHierarchy && s.enabled && s.sharedMesh != null && s.sharedMesh.blendShapeCount > 0)
                       .ToList();
         if (allSmrs.Count > 0)

@@ -60,6 +60,8 @@ public class SwingController : MonoBehaviour
         UpdateCurrentAvatar();
         if (currentReceiver == null || currentReceiver.avatarAnimator == null)
             return;
+        if (currentReceiver.avatarAnimator.avatar == null || !currentReceiver.avatarAnimator.isHuman)
+            return;
 
         foreach (var entry in follows)
         {
